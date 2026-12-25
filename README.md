@@ -629,7 +629,8 @@ GitHub Pages, dan LinkedIn.
 ### Lapis 1 — Profil publik BuktiKarya sebagai identitas utama
 
 Kenapa yang pertama? Di profil BuktiKarya-lah **bukti terverifikasi** milikmu dikumpulkan: karya yang sudah diperiksa
-dan kemampuan yang sudah diputuskan. Halaman lain cukup menautkan ke sini.
+dan kemampuan yang sudah diputuskan. LinkedIn (Lapis 3) adalah identitas profesionalmu lintas bidang, dan tautannya
+**wajib** di Standar Karya.
 
 **Lakukan**
 1. Masuk ke BuktiKarya → menu **Profil** (Edit Profil).
@@ -656,7 +657,7 @@ dan kemampuan yang sudah diputuskan. Halaman lain cukup menautkan ke sini.
    (`https://<username>.github.io/web-profil-<namapanggilan>/`) atau alamat akun GitHub-mu.
 5. Pastikan halaman Pages sudah hidup ([4.3](#43-terbitkan-dengan-github-pages)).
 
-### Lapis 3 — LinkedIn (sangat disarankan)
+### Lapis 3 — LinkedIn (wajib di Standar Karya)
 
 **Lakukan**
 1. Buat akun di https://www.linkedin.com/ (bila belum punya), atau rapikan yang sudah ada.
@@ -682,8 +683,8 @@ git push
 
 **Yang ditempel di BuktiKarya** (Beranda → ubin **Standar Karya** → Modul 2):
 - **Tautan tempat karyamu disimpan:** alamat repo `https://github.com/<username>/web-profil-<namapanggilan>`.
-- **Tautan profil profesional:** isi dengan **LinkedIn**. Bila belum punya LinkedIn, sementara isi alamat profil
-  BuktiKarya-mu, lalu ganti dengan LinkedIn begitu sudah ada.
+- **Tautan profil profesional:** isi dengan alamat profil **LinkedIn**-mu (wajib). Learner di bawah 16 tahun yang
+  belum boleh membuat akun LinkedIn: isi profil profesional lain yang bisa dibuka publik, sesuai petunjuk di layar.
 
 **Contoh hasil yang benar**
 
