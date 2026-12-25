@@ -1,0 +1,4 @@
+# berkas sistem yang tidak perlu ikut ke GitHub
+Thumbs.db
+desktop.ini
+.DS_Store

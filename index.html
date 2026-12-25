@@ -3,38 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- LANGKAH 0: ganti judul ini dengan namamu, mis. "Profil Rina — Web Developer" -->
-  <title>Profil Saya</title>
+  <!-- GANTI: namamu dan judul singkatmu -->
+  <title>Nama Kamu · Judul singkat</title>
+  <meta name="description" content="Profil Nama Kamu: judul singkat, karya pilihan, dan tautan profil profesional.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- SESI 1: isi setiap bagian di bawah dengan elemen HTML semantik. Lihat README, Sesi 1. -->
-  <header>
-    <!-- nama + navigasi ke #tentang, #keahlian, #proyek, #kontak -->
+  <!--
+    CARA MENGISI HALAMAN INI (tanpa perlu bisa coding)
+    - Ganti hanya TEKS yang berada di antara tanda > dan <.
+      Contoh:  <h1>Nama Kamu</h1>   menjadi   <h1>Rina Andini</h1>
+    - Ganti tautan di dalam tanda kutip href="...".
+    - Jangan menghapus tanda < > atau tanda kutip.
+    - Baris yang diawali tanda catatan seperti baris ini tidak tampil di halaman.
+  -->
+
+  <header class="kepala">
+    <!-- GANTI FOTO: simpan fotomu sebagai img/foto.jpg, lalu ubah src="img/foto.svg" menjadi src="img/foto.jpg" -->
+    <img class="foto" src="img/foto.svg" alt="Foto Nama Kamu">
+    <div>
+      <h1>Nama Kamu</h1>
+      <!-- GANTI: judul singkat, contoh "Web developer pemula · SMK/Kampus Kamu" -->
+      <p class="judul">Judul singkat · Sekolah atau kampus</p>
+      <nav aria-label="Menu">
+        <a href="#tentang">Tentang</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#karya">Karya</a>
+        <a href="#profil">Profil &amp; kontak</a>
+      </nav>
+    </div>
   </header>
 
   <main>
     <section id="tentang">
-      <!-- LANGKAH 0: tulis 2–3 kalimat tentang dirimu sendiri -->
+      <h2>Tentang saya</h2>
+      <!-- GANTI: 2–3 kalimat tentang dirimu. Jangan tulis alamat rumah, nomor HP, atau data keluarga. -->
+      <p>
+        Tulis 2–3 kalimat tentang dirimu: bidang yang sedang kamu pelajari, apa yang sedang kamu kerjakan,
+        dan apa yang ingin kamu kuasai berikutnya.
+      </p>
     </section>
 
     <section id="keahlian">
-      <!-- daftar keahlianmu -->
+      <h2>Keahlian yang sedang saya latih</h2>
+      <!-- GANTI: 3–5 keahlianmu. Tambah baris <li>...</li> bila perlu. -->
+      <ul class="keahlian">
+        <li>Keahlian 1</li>
+        <li>Keahlian 2</li>
+        <li>Keahlian 3</li>
+      </ul>
     </section>
 
-    <section id="proyek">
-      <!-- SESI 3: daftar proyek akan diisi dari JavaScript -->
+    <section id="karya">
+      <h2>Karya pilihan</h2>
+      <!-- GANTI: 1–3 karya. Tautan boleh ke repo, artikel, video, atau halaman BuktiKarya. -->
+      <div class="kartu-daftar">
+        <article class="kartu">
+          <h3>Repo pertama saya</h3>
+          <p>Halaman profil ini, dibuat dan diterbitkan dengan Git dan GitHub Pages.</p>
+          <a href="https://github.com/USERNAME/web-profil-NAMA">Lihat repo</a>
+        </article>
+        <article class="kartu">
+          <h3>Artikel pertama saya</h3>
+          <p>Satu kalimat tentang isi artikelmu.</p>
+          <a href="https://contoh.blog/artikel-saya">Baca artikel</a>
+        </article>
+      </div>
     </section>
 
-    <section id="kontak">
-      <!-- SESI 2: formulir kontak -->
+    <section id="profil">
+      <h2>Profil &amp; kontak</h2>
+      <!-- GANTI: tautan profilmu. Hapus baris yang belum kamu punya. -->
+      <ul class="tautan">
+        <li><a href="https://buktikarya.id/contributors/NAMA-KAMU">Profil BuktiKarya (bukti terverifikasi)</a></li>
+        <li><a href="https://www.linkedin.com/in/NAMA-KAMU">LinkedIn</a></li>
+        <li><a href="https://github.com/USERNAME">GitHub</a></li>
+      </ul>
     </section>
   </main>
 
   <footer>
-    <!-- tahun + namamu -->
+    <!-- GANTI: tahun dan namamu -->
+    <p>© 2027 Nama Kamu</p>
   </footer>
-
-  <script src="js/app.js"></script>
 </body>
 </html>

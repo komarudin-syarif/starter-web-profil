@@ -1,11 +1,83 @@
-/* SESI 1: tata letak dan tampilan. Struktur tetap di index.html, tampilan di sini. */
+/*
+  Tampilan halaman profil. Sudah jadi: kamu TIDAK wajib mengubah apa pun di sini.
+  Mau warna lain? Ganti kode warna di --warna-utama (contoh: #0f766e hijau tosca, #7c3aed ungu, #b45309 cokelat).
+*/
+:root {
+  --warna-utama: #1d4ed8;
+  --warna-teks: #1f2937;
+  --warna-latar: #f8fafc;
+  --warna-kartu: #ffffff;
+}
 
-/* 1. Dasar: font, warna, jarak */
+* { box-sizing: border-box; }
 
-/* 2. Header dan navigasi (flexbox) */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--warna-teks);
+  background: var(--warna-latar);
+}
 
-/* 3. Bagian-bagian halaman */
+img { max-width: 100%; height: auto; }
 
-/* 4. Responsif: layar kecil (HP) */
+a { color: var(--warna-utama); }
+
+/* Kepala halaman: foto, nama, judul, menu */
+.kepala {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 1rem 1.5rem;
+}
+
+.foto {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--warna-utama);
+  background: #e5e7eb;
+}
+
+.kepala h1 { margin: 0; font-size: 2rem; }
+.judul { margin: 0.25rem 0 0.75rem; color: #4b5563; }
+
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+nav a { text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+
+/* Bagian-bagian halaman */
+main { max-width: 900px; margin: 0 auto; padding: 0 1rem; }
+section { padding: 1.5rem 0; border-top: 1px solid #e5e7eb; }
+h2 { color: var(--warna-utama); margin-top: 0; }
+
+.keahlian { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; }
+.keahlian li {
+  background: var(--warna-kartu);
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 0.25rem 0.9rem;
+}
+
+.kartu-daftar { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.kartu {
+  background: var(--warna-kartu);
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+.kartu h3 { margin-top: 0; }
+
+.tautan { padding-left: 1.2rem; }
+
+footer { text-align: center; padding: 2rem 1rem; color: #6b7280; font-size: 0.9rem; }
+
+/* Layar kecil (HP) */
 @media (max-width: 600px) {
+  .kepala { flex-direction: column; align-items: flex-start; }
+  .kepala h1 { font-size: 1.6rem; }
 }

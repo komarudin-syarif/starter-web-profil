@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Ilustrasi foto profil (ganti dengan fotomu)">
+  <rect width="240" height="240" fill="#dbeafe"/>
+  <circle cx="120" cy="95" r="45" fill="#93c5fd"/>
+  <path d="M40 220c8-46 42-72 80-72s72 26 80 72z" fill="#93c5fd"/>
+  <text x="120" y="232" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle" fill="#1e3a8a">ganti dengan fotomu</text>
+</svg>

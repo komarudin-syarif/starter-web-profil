@@ -1,908 +1,890 @@
-# Starter Web Profil
+# Web Profil — Nama Kamu
 
-Kerangka untuk membangun **web profil pribadi** langkah demi langkah: HTML, CSS, JavaScript, PHP, dan (jalur lanjut) MySQL.
-Repo ini **bukan jawaban jadi**. Isinya hanya kerangka kosong. Halaman, isi, warna, dan proyek di dalamnya harus milikmu sendiri.
+> **Ini repo pertamamu untuk Standar Karya.** Bagian di atas garis tebal adalah **milikmu**: isi sedikit demi sedikit
+> mengikuti langkah SK-0 sampai SK-5 di panduan. Panduan lengkapnya ada di bawah garis tebal.
+> Pada SK-3 kamu menghapus bagian panduan dari README-mu (panduan aslinya tetap bisa dibuka di
+> [repo templat](https://github.com/komarudin-syarif/starter-web-profil)).
 
-**Tanda tingkat**
-- 🟢 **Wajib**: dikerjakan semua peserta.
-- 🔵 **Lanjut**: untuk yang sudah selesai bagian wajib dan ingin lebih jauh (mis. database).
+## Tentang saya
+<!-- SK-0: ganti kalimat di bawah ini dengan satu kalimat tentang dirimu -->
+Satu kalimat tentang dirimu.
+
+## Profil profesional
+<!-- SK-2: ganti tautan di bawah ini dengan tautanmu sendiri -->
+- Halaman profil: https://USERNAME.github.io/web-profil-NAMA/
+- Profil BuktiKarya: https://buktikarya.id/contributors/NAMA-KAMU
+- LinkedIn: https://www.linkedin.com/in/NAMA-KAMU
+
+## Artikel saya
+<!-- SK-1: judul dan tautan artikelmu yang sudah terbit; kerangkanya di docs/artikel.md -->
+- Judul artikel — tautan artikel
+
+## Proyek ini
+<!-- SK-3: masalah, fitur, cara menjalankan, tangkapan layar, yang dipelajari -->
+Diisi pada SK-3.
+
+## Rencana kerja tim
+<!-- SK-4 -->
+Lihat [docs/rencana-tim.md](docs/rencana-tim.md).
+
+## Penggunaan AI
+<!-- SK-5 -->
+Diisi pada SK-5. Jawaban skenario etika AI ada di [docs/etika-ai.md](docs/etika-ai.md).
+
+---
+---
+
+# Panduan repo pertama (Standar Karya)
+
+Panduan ini untuk kamu yang **belum pernah** memakai terminal, Git, maupun GitHub. Setiap perintah dijelaskan:
+**di mana diketik, apa artinya, kenapa dilakukan, dan apa yang terlihat kalau berhasil.** Langkah ditulis untuk
+**Windows** lebih dulu; catatan untuk macOS/Linux ada di bawahnya.
+
+Repo ini dipakai **semua learner**, apa pun bidangmu (web, data, jaringan, FTTH, digital marketing, dan lainnya).
+Kamu tidak perlu bisa coding: halaman profilnya sudah jadi, kamu cukup mengganti teks dan foto.
+
+## Contoh hasil akhir
+
+Begini hasil yang dituju sesudah SK-0 sampai SK-5 selesai (repo contoh fiktif
+[web-profil-contoh](https://github.com/komarudin-syarif/web-profil-contoh)):
+
+![Contoh hasil akhir: halaman profil di GitHub Pages dan riwayat commit SK-0 sampai SK-5](docs/img/contoh-hasil-akhir.png)
+
+Satu repo, satu halaman profil yang bisa dibuka siapa pun, dan riwayat commit yang menunjukkan pekerjaanmu langkah
+demi langkah. Repo yang sama terus kamu pakai dan kembangkan di kegiatan berikutnya.
 
 **Format setiap langkah**
 - **Tujuan**: apa yang dicapai, satu kalimat.
-- **Lakukan**: perintah atau kode, siap salin.
+- **Lakukan**: yang kamu kerjakan, perintah siap salin.
 - **Cek berhasil**: apa yang harus terlihat.
-- **Kalau macet**: penyebab umum dan solusinya.
-- **Commit**: contoh pesan commit.
-
-> **Aturan memakai AI.** Kode kamu tulis dan jelaskan sendiri. AI boleh dipakai untuk **bertanya** ("kenapa ini error?",
-> "apa beda flex dan grid?"), bukan untuk menuliskan halamanmu. Setiap sesi punya satu "Prompt tanya AI" sebagai contoh.
-
-> **Kenapa riwayat commit penting.** Pemeriksa melihat riwayat commit di repo-mu: langkah demi langkah, dengan pesan yang
-> jelas, dari kerangka sampai jadi. Repo yang isinya sama persis dengan templat ini tidak menunjukkan apa pun tentang
-> kemampuanmu. Karena itu setiap sesi punya langkah **Personalisasi wajib**.
+- **Kalau macet**: penyebab umum dan cara memperbaikinya.
+- **Commit**: pesan commit yang dipakai.
 
 ## Daftar isi
-- [Persiapan dan Standar Karya](#persiapan-dan-standar-karya)
-- [Langkah 0: Repo pertamamu](#langkah-0-repo-pertamamu)
-- [Sesi 1: Halaman dan tata letak](#sesi-1-halaman-dan-tata-letak)
-- [Sesi 2: Formulir dan validasi](#sesi-2-formulir-dan-validasi)
-- [Jeda: tugas mandiri](#jeda-tugas-mandiri)
-- [Sesi 3: Interaksi halaman](#sesi-3-interaksi-halaman)
-- [Sesi 4: Penyelesaian dan pengajuan bukti](#sesi-4-penyelesaian-dan-pengajuan-bukti)
-- [Lampiran](#lampiran)
-- [Kelas yang memakai](#kelas-yang-memakai)
+- [Contoh hasil akhir](#contoh-hasil-akhir)
+- [1. Persiapan](#1-persiapan)
+- [2. Langkah 0: buat repo pertamamu dari templat](#2-langkah-0-buat-repo-pertamamu-dari-templat)
+- [3. Git lokal dan online, langkah demi langkah](#3-git-lokal-dan-online-langkah-demi-langkah)
+- [4. Halaman profil siap pakai](#4-halaman-profil-siap-pakai)
+- [5. Markdown dasar untuk README](#5-markdown-dasar-untuk-readme)
+- [SK-1 Standar Artikel & Blog](#sk-1-standar-artikel--blog)
+- [SK-2 Standar GitHub & LinkedIn Profesional](#sk-2-standar-github--linkedin-profesional)
+- [SK-3 Standar Project & Dokumentasi](#sk-3-standar-project--dokumentasi)
+- [SK-4 Standar Kolaborasi Tim](#sk-4-standar-kolaborasi-tim)
+- [SK-5 Etika Penggunaan AI dalam Proses Kerja](#sk-5-etika-penggunaan-ai-dalam-proses-kerja)
+- [Cara owner/pemeriksa mengecek](#cara-ownerpemeriksa-mengecek)
+- [Kalau macet](#kalau-macet)
+- [Ide artikel: kerangka 5 kalimat](#ide-artikel-kerangka-5-kalimat)
+- [Penutup dan cheatsheet](#penutup-dan-cheatsheet)
+
+**Peta modul Standar Karya ↔ repo ini**
+
+| Modul di BuktiKarya | Yang dikerjakan di repo | Berkas yang diisi | Pesan commit | Yang ditempel di BuktiKarya |
+|---|---|---|---|---|
+| (bukan modul) | repo dari templat, commit pertama, halaman profil awal | README "Tentang saya", `index.html` | `SK-0: Repo pertama saya` | — |
+| Modul 1 · Standar Artikel & Blog | kerangka + artikel terbit | `docs/artikel.md`, README "Artikel saya" | `SK-1: Standar Artikel & Blog` | tautan artikel yang terbit |
+| Modul 2 · Standar GitHub & LinkedIn Profesional | profil BuktiKarya, halaman profil terbit, LinkedIn | `index.html`, README "Profil profesional" | `SK-2: Standar GitHub & LinkedIn Profesional` | tautan repo + tautan profil profesional |
+| Modul 3 · Standar Project & Dokumentasi | README mengikuti standar project | README "Proyek ini", `docs/img/` | `SK-3: Standar Project & Dokumentasi` | — (modul ini hanya kuis) |
+| Modul 4 · Standar Kolaborasi Tim | draf rencana kerja tim | `docs/rencana-tim.md` | `SK-4: Standar Kolaborasi Tim` | teks rencana (salin dari berkas) |
+| Modul 5 · Etika Penggunaan AI dalam Proses Kerja | jawaban 3 skenario + catatan penggunaan AI | `docs/etika-ai.md`, README "Penggunaan AI" | `SK-5: Etika Penggunaan AI` | teks jawaban (salin dari berkas) |
+
+Kuis setiap modul tetap dikerjakan di kursus Standar Karya. Repo ini tempat kerjamu, dan pemeriksa memakainya untuk
+mengecek dengan cepat.
 
 ---
 
-## Persiapan dan Standar Karya
+## 1. Persiapan
 
-🟢 **Tujuan:** semua alat siap di laptopmu sebelum Sesi 1, dan tautan untuk Standar Karya sudah terkumpul.
+### 1.1 Apa itu terminal
+
+Terminal adalah jendela tempat kamu memberi perintah ke komputer dengan mengetik, bukan dengan mengeklik.
+Git dijalankan lewat perintah seperti ini, jadi kita memakai terminal untuk menyimpan dan mengirim pekerjaan ke GitHub.
+
+### 1.2 Pasang alat: akun GitHub, Git, VS Code
+
+**Tujuan:** punya akun GitHub dan dua aplikasi di laptopmu, Git dan VS Code.
 
 **Lakukan**
-1. Buat akun GitHub di https://github.com/signup (pakai email yang aktif).
-2. Pasang:
-   - **VS Code**: https://code.visualstudio.com/
-   - **Git**: https://git-scm.com/downloads (Windows: biarkan semua pilihan bawaan).
-   - **XAMPP** (berisi PHP + MySQL): https://www.apachefriends.org/
-3. Kenalkan dirimu ke Git (sekali saja, **wajib sebelum commit pertama**; tanpa ini commit ditolak atau tercatat atas nama yang salah):
-   ```bash
-   git config --global user.name "Nama Kamu"
-   git config --global user.email "email-github-kamu@contoh.com"
-   ```
-4. Lanjut ke [Langkah 0](#langkah-0-repo-pertamamu). Laptop bermasalah? Pakai [jalur tanpa instal](#jalur-tanpa-instal-kalau-laptopmu-bermasalah-di-hari-pertama).
-5. Siapkan tiga tautan untuk **Standar Karya** di BuktiKarya (diisi sesudah akunmu aktif):
-   - tautan repo GitHub dari Langkah 0;
-   - tautan profil LinkedIn (atau profil profesional lain yang bisa dibuka publik);
-   - tautan satu artikel atau tulisanmu. Belum punya? Pakai [kerangka artikel](#ide-artikel-yang-saya-bangun-di-sesi-12) sesudah Sesi 2.
+1. **Akun GitHub.** Buka https://github.com/signup, daftar dengan surel yang aktif, lalu konfirmasi surelmu.
+   Pilih **username** yang rapi dan profesional (huruf kecil, tanpa kata aneh), karena username itu muncul di alamat
+   halaman profilmu. Contoh: `rinaandini`.
+2. **Git.** Buka https://git-scm.com/downloads → **Windows** → unduh dan jalankan penginstalnya. Biarkan semua pilihan
+   bawaan, kecuali satu: pada layar **"Choosing the default editor used by Git"** pilih
+   **"Use Visual Studio Code as Git's default editor"**. Klik **Next** sampai **Install** selesai.
+3. **VS Code.** Buka https://code.visualstudio.com/ → unduh untuk Windows → pasang. Pada layar **Select Additional
+   Tasks**, pastikan **"Add to PATH"** tercentang (supaya perintah `code .` bisa dipakai nanti).
+4. Tutup semua jendela terminal yang sedang terbuka (kalau ada), supaya Git yang baru terpasang dikenali.
+
+**Cek berhasil:** di menu Start, kamu menemukan **Git Bash** dan **Visual Studio Code**.
+
+**Kalau macet**
+- *Penginstal diblokir antivirus/SmartScreen*: klik **More info → Run anyway** hanya bila berkas diunduh dari alamat
+  resmi di atas.
+- *Laptop sekolah/kampus tidak boleh memasang aplikasi*: pakai [jalur tanpa instal](#16-jalur-tanpa-instal-githubdev)
+  dulu, lalu minta bantuan pengelola laboratorium.
+
+> macOS: Git biasanya sudah ada (ketik `git --version` di aplikasi **Terminal**; bila belum, macOS menawarkan
+> pemasangan). Linux: `sudo apt install git`. VS Code: unduh dari alamat yang sama.
+
+### 1.3 Membuka terminal
+
+Ada dua cara. Pakai yang paling mudah untukmu.
+
+**Cara A — Git Bash dari menu Start (Windows)**
+1. Tekan tombol **Windows** di keyboard, ketik `git bash`, lalu tekan **Enter**.
+2. Muncul jendela hitam bertuliskan namamu dan tanda `$`. Itulah terminal.
+
+![Ilustrasi: membuka Git Bash dari menu Start](docs/img/ilustrasi-git-bash-start.png)
+
+**Cara B — klik kanan di folder → "Open Git Bash here"**
+1. Buka **File Explorer**, masuk ke folder yang kamu mau.
+2. Klik kanan di area kosong folder. Di Windows 11, pilih **Show more options** dulu, lalu **Open Git Bash here**.
+3. Terminal terbuka **langsung di folder itu**.
+
+![Ilustrasi: klik kanan di folder lalu Open Git Bash here](docs/img/ilustrasi-open-git-bash-here.png)
+
+**Cara C — Terminal di dalam VS Code** (dipakai sesudah proyek dibuka di VS Code)
+1. Di VS Code, klik menu **Terminal → New Terminal**.
+2. Panel terminal muncul di bagian bawah VS Code. Bila tertulis `powershell`, klik panah kecil **˅** di samping tanda
+   **+** pada panel itu, lalu pilih **Git Bash**.
+
+![Ilustrasi: Terminal → New Terminal di VS Code](docs/img/ilustrasi-terminal-vscode.png)
+
+> Dalam panduan ini, kotak berlatar abu-abu seperti di bawah adalah **perintah yang kamu ketik di terminal**, lalu
+> tekan **Enter**. Jangan ikut mengetik tanda `$`. Baris yang diawali `#` hanya penjelasan.
+> ```bash
+> $ pwd
+> ```
+> Menyalin dan menempel di Git Bash: tempel dengan **Shift+Insert** atau klik kanan → **Paste**
+> (Ctrl+V tidak selalu bekerja di Git Bash).
+
+> macOS: buka aplikasi **Terminal** (Cmd+Spasi, ketik `terminal`). Linux: **Ctrl+Alt+T**.
+
+### 1.4 Folder kerja Documents/proyek
+
+**Tujuan:** semua repo-mu tersimpan di satu tempat yang rapi: `Documents/proyek`.
+
+Kenapa satu folder khusus? Supaya repo mudah ditemukan, tidak tercampur dengan unduhan atau tugas lain, dan kamu
+selalu tahu harus membuka terminal di mana.
+
+Tiga perintah dasar untuk berpindah folder di terminal:
+
+| Perintah | Artinya | Contoh hasil |
+|---|---|---|
+| `pwd` | *print working directory*: "aku sedang di folder mana?" | `/c/Users/Rina` |
+| `ls` | *list*: tampilkan isi folder ini | `Desktop  Documents  Downloads  Music` |
+| `cd <nama>` | *change directory*: pindah ke folder `<nama>` | (tidak menampilkan apa pun bila berhasil) |
+| `cd ..` | naik satu folder ke atas | |
+
+**Lakukan** — buka Git Bash (Cara A), lalu ketik satu per satu:
+```bash
+pwd
+# terlihat: /c/Users/<nama-akun-windows>   ← ini folder rumahmu
+
+cd Documents
+mkdir proyek
+# mkdir = make directory: membuat folder baru bernama "proyek"
+
+cd proyek
+pwd
+# terlihat: /c/Users/<nama-akun-windows>/Documents/proyek
+```
+
+**Cek berhasil:** `pwd` menampilkan alamat yang diakhiri `/Documents/proyek`. Di File Explorer, folder
+**Documents → proyek** sekarang ada (masih kosong).
+
+**Kalau macet**
+- *`cd: Documents: No such file or directory`*: kamu tidak sedang di folder rumah. Ketik `cd ~` (kembali ke folder
+  rumah), lalu ulangi `cd Documents`. Di beberapa laptop, Documents berada di OneDrive: coba `cd ~/OneDrive/Documents`.
+- *`mkdir: cannot create directory 'proyek': File exists`*: foldernya sudah ada. Tidak apa-apa, lanjutkan `cd proyek`.
+
+### 1.5 Kenalkan dirimu ke Git: git config
+
+**Tujuan:** setiap commit tercatat atas namamu, dengan surel yang sama dengan akun GitHub-mu.
+
+Git mencatat **siapa** yang membuat setiap perubahan. Bila nama dan surel di laptopmu sama dengan akun GitHub,
+GitHub mengenali commit itu sebagai milikmu (foto profilmu muncul di riwayat commit). Bila berbeda, commit tercatat
+atas nama asing dan pemeriksa tidak bisa memastikan itu pekerjaanmu.
+
+**Lakukan** — ketik di terminal, **dari folder mana saja** (`--global` berarti pengaturan ini berlaku untuk semua repo
+di laptopmu, jadi cukup sekali):
+```bash
+git config --global user.name "Nama Lengkap Kamu"
+git config --global user.email "surel-yang-dipakai-di-github@contoh.com"
+```
+Mau surelmu tidak tampil publik? Di GitHub: foto profil → **Settings → Emails** → centang **Keep my email addresses
+private**, lalu salin alamat yang berakhiran `@users.noreply.github.com` dan pakai alamat itu di perintah kedua.
 
 **Cek berhasil**
 ```bash
-git --version
-git config --global user.name
-php -v
+git config --list
 ```
-`git --version` dan `php -v` menampilkan nomor versi; `git config --global user.name` menampilkan namamu. Di XAMPP Control Panel, tombol **Start** untuk Apache dan MySQL membuat keduanya hijau.
+Di daftar yang muncul ada baris `user.name=Nama Lengkap Kamu` dan `user.email=...` sesuai yang kamu ketik.
+Daftar panjang? Tekan **q** untuk keluar.
 
 **Kalau macet**
-- *`php` tidak dikenali di terminal*: folder PHP belum ada di PATH. Di Windows, tambahkan `C:\xampp\php` ke PATH, atau jalankan PHP lewat XAMPP Shell.
-- *Apache tidak mau Start (port 80 dipakai)*: aplikasi lain memakai port 80 (mis. Skype, IIS). Tutup aplikasi itu, atau ubah port Apache ke 8080 di **Config → httpd.conf**.
-- *Instalasi XAMPP diblokir antivirus*: izinkan sementara, atau pasang ke `C:\xampp` (bukan `Program Files`).
+- *`git: command not found`*: Git belum terpasang, atau terminal dibuka sebelum Git dipasang. Tutup terminal, buka lagi.
+- *Salah ketik nama*: jalankan lagi perintah yang sama dengan isi yang benar; nilai lama tertimpa.
 
----
+### 1.6 Jalur tanpa instal (github.dev)
 
-## Langkah 0: Repo pertamamu
-
-🟢 **Prasyarat:** bagian [Persiapan](#persiapan-dan-standar-karya) selesai, termasuk `git config`.
-
-🟢 **Tujuan:** punya repo GitHub sendiri yang berisi kerangka ini, dengan namamu di dalamnya, dalam 15 menit.
+**Tujuan:** tetap bisa mulai hari ini walau Git atau VS Code belum bisa dipasang di laptopmu.
 
 **Lakukan**
-1. Masuk ke GitHub. Di halaman repo ini, klik tombol hijau **Use this template** → **Create a new repository**.
-2. Isi **Repository name**: `web-profil-<namapanggilan>`, huruf kecil tanpa spasi. Contoh: `web-profil-rina`.
-3. Pilih **Public**, lalu klik **Create repository**.
-4. Salin alamat repo barumu (tombol hijau **Code** → HTTPS), lalu di terminal:
-   ```bash
-   cd Documents
-   git clone https://github.com/<username>/web-profil-<namapanggilan>.git
-   cd web-profil-<namapanggilan>
-   code .
-   ```
-5. Buka `index.html`. Ganti isi `<title>` dengan namamu, mis. `Profil Rina — Web Developer`.
-6. Di `<section id="tentang">`, tulis 2–3 kalimat tentang dirimu (bukan menyalin contoh).
-
-**Cek berhasil**
-- Di GitHub, repo `web-profil-<namapanggilan>` ada di akunmu dan berlabel "generated from ... starter-web-profil".
-- Saat `index.html` dibuka di browser, judul tab berisi namamu.
-
-**Kalau macet**
-- *`git` tidak dikenali*: Git belum terpasang atau terminal belum dibuka ulang sesudah instalasi. Pasang Git (lihat Persiapan), tutup lalu buka lagi terminal.
-- *Diminta login saat `git push`*: GitHub tidak menerima kata sandi akun untuk push. Gunakan login lewat browser yang muncul (Git Credential Manager), atau buat *personal access token*.
-- *Tombol "Use this template" tidak ada*: kamu belum login GitHub, atau sedang membuka repo hasil fork orang lain. Buka repo templat aslinya.
-
-**Commit**
-```bash
-git add index.html
-git commit -m "Langkah 0: judul dan bagian tentang saya"
-git push
-```
-
-### Jalur tanpa instal (kalau laptopmu bermasalah di hari pertama)
-
-🟢 **Tujuan:** tetap bisa mulai dan membuat commit pertama walau VS Code, Git, atau XAMPP belum terpasang.
-
-**Lakukan**
-1. Kerjakan langkah 1–3 di atas (Use this template → nama repo → Create).
+1. Kerjakan [Langkah 0](#2-langkah-0-buat-repo-pertamamu-dari-templat) (semuanya di browser).
 2. Buka repo barumu di GitHub, lalu tekan tombol **`.`** (titik) di keyboard. Editor **github.dev** terbuka di browser.
-   (Atau ganti `github.com` di alamat menjadi `github.dev`.)
-3. Klik `index.html` di panel kiri. Ganti `<title>` dan isi `<section id="tentang">` seperti langkah 5–6.
-4. Klik ikon **Source Control** (ikon cabang di panel kiri), tulis pesan commit, lalu klik **Commit & Push**.
+   Atau ganti `github.com` di alamat menjadi `github.dev`.
+3. Klik berkas di panel kiri (mis. `README.md`), ubah, lalu tekan **Ctrl+S**.
+4. Klik ikon **Source Control** (ikon cabang di panel kiri), tulis pesan commit (mis. `SK-0: Repo pertama saya`), lalu
+   klik **Commit & Push**.
 
-**Cek berhasil:** kembali ke `github.com/<username>/web-profil-<namapanggilan>`. Di bagian atas daftar berkas, commit terakhir
-berisi pesanmu.
+**Cek berhasil:** kembali ke `github.com/<username>/web-profil-<namapanggilan>`. Di atas daftar berkas, commit
+terakhir berisi pesanmu.
 
 **Kalau macet**
-- *Tombol titik tidak membuka apa pun*: kursor sedang berada di kotak isian. Klik bagian kosong halaman dulu, lalu tekan `.`.
-- *Tombol Commit abu-abu*: belum ada perubahan yang disimpan. Tekan Ctrl+S di berkas yang diubah.
-- *Tidak bisa melihat hasil halaman*: github.dev tidak menjalankan PHP dan tidak punya pratinjau. Untuk Sesi 1 cukup;
-  lihat hasilnya sesudah GitHub Pages aktif (Sesi 4) atau sesudah alat terpasang.
+- *Tombol titik tidak membuka apa pun*: kursor sedang di kotak isian. Klik bagian kosong halaman dulu, lalu tekan `.`.
+- *Tombol Commit abu-abu*: belum ada perubahan yang disimpan. Tekan **Ctrl+S** di berkas yang diubah.
 
-> Jalur ini hanya untuk hari pertama. **Pasang alat di bagian Persiapan secepatnya**: mulai Sesi 2 kamu butuh PHP (XAMPP)
-> di laptopmu. Sesudah alat terpasang, `git clone` repo-mu (langkah 4) dan lanjutkan dari laptop.
-
-> **Repo inilah yang kamu tautkan di Standar Karya BuktiKarya, kolom GitHub.** Tidak perlu memikirkan proyek lain dulu.
+> Jalur ini hanya untuk hari pertama. Pasang Git dan VS Code secepatnya, lalu lanjutkan dari
+> [3.1 git clone](#31-git-clone-salin-repo-ke-laptop). Semua commit yang sudah kamu buat di github.dev tetap ada.
 
 ---
 
-## Sesi 1: Halaman dan tata letak
+## 2. Langkah 0: buat repo pertamamu dari templat
 
-Rujukan belajar unit: J.620100.005.01, J.620100.015.01, J.620100.016.01 (lihat [Lampiran](#unit-skkni--bagian-proyek)).
+**Tujuan:** punya repo GitHub sendiri bernama `web-profil-<namapanggilan>` yang berisi halaman profil dan panduan ini.
 
-### 1.1 🟢 Kerangka HTML semantik
+Repo (*repository*) adalah folder proyek beserta seluruh riwayat perubahannya. **Templat** adalah repo yang boleh kamu
+salin menjadi repo baru milikmu sendiri, dengan riwayat yang mulai dari nol.
 
-**Tujuan:** halaman profil punya struktur yang jelas memakai elemen yang sesuai maknanya.
+**Lakukan**
+1. Masuk (login) ke GitHub.
+2. Buka https://github.com/komarudin-syarif/starter-web-profil.
+3. Klik tombol hijau **Use this template** → **Create a new repository**.
 
-**Lakukan** — isi `index.html` di dalam elemen yang sudah ada. Contoh pola (tulis isinya sendiri):
-```html
-<header>
-  <h1>Nama Kamu</h1>
-  <nav>
-    <ul>
-      <li><a href="#tentang">Tentang</a></li>
-      <li><a href="#keahlian">Keahlian</a></li>
-      <li><a href="#proyek">Proyek</a></li>
-      <li><a href="#kontak">Kontak</a></li>
-    </ul>
-  </nav>
-</header>
+   ![Ilustrasi: tombol Use this template → Create a new repository (tombol ini hanya tampil bila sudah login)](docs/img/ilustrasi-use-this-template.png)
 
-<section id="keahlian">
-  <h2>Keahlian</h2>
-  <ul>
-    <li>HTML</li>
-    <!-- tambahkan keahlianmu sendiri -->
-  </ul>
-</section>
-```
-Aturan:
-- Satu `<h1>` saja di seluruh halaman (namamu). Judul bagian memakai `<h2>`.
-- Pakai `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>` sesuai fungsinya, bukan `<div>` untuk semuanya.
-- Setiap `<img>` wajib punya `alt` yang menjelaskan gambarnya.
+4. Isi **Repository name**: `web-profil-<namapanggilan>`, huruf kecil tanpa spasi. Contoh: `web-profil-rina`.
+5. Pilih **Public** (supaya pemeriksa dan GitHub Pages bisa membukanya), lalu klik **Create repository**.
 
-**Cek berhasil**
-- Buka `index.html` di browser: semua bagian tampil berurutan, klik menu "Kontak" melompat ke bagian kontak.
-- Klik kanan → **Inspect**: tidak ada tanda merah di tab Console.
+**Cek berhasil:** kamu berada di `https://github.com/<username>/web-profil-<namapanggilan>`, dan di bawah nama repo
+tertulis **generated from komarudin-syarif/starter-web-profil**.
 
 **Kalau macet**
-- *Menu tidak melompat*: `href="#kontak"` harus sama persis dengan `id="kontak"` (huruf kecil, tanpa spasi).
-- *Halaman kosong*: ada tag yang belum ditutup. Di VS Code, cari garis merah atau pakai **Format Document** (Shift+Alt+F) untuk melihat struktur.
-- *Karakter aneh (Ã©)*: baris `<meta charset="UTF-8">` terhapus. Kembalikan di dalam `<head>`.
+- *Tombol "Use this template" tidak ada*: kamu belum login, atau sedang membuka repo hasil salinan orang lain. Buka
+  alamat repo templat di atas.
+- *"Name already exists"*: kamu sudah pernah membuat repo dengan nama itu. Pakai repo yang sudah ada, atau tambahkan
+  angka (`web-profil-rina2`).
+
+> **Repo inilah yang kamu tautkan di Standar Karya BuktiKarya** (isian "Tautan tempat karyamu disimpan" di Modul 2).
+
+---
+
+## 3. Git lokal dan online, langkah demi langkah
+
+Kamu punya **dua salinan** repo yang sama:
+- **lokal**: di laptopmu, tempat kamu mengubah berkas;
+- **online**: di GitHub, tempat orang lain (dan pemeriksa) melihat hasilmu.
+
+Git yang menjaga keduanya tetap sama. Siklus yang akan kamu ulang terus:
+
+```mermaid
+flowchart LR
+  A["Laptop: ubah berkas"] --> B["Simpan (Ctrl+S)"]
+  B --> C["git status"]
+  C --> D["git add"]
+  D --> E["git commit -m 'SK-n: ...'"]
+  E --> F["git push"]
+  F --> G[("GitHub")]
+  G -- "git pull" --> A
+```
+
+### 3.1 git clone: salin repo ke laptop
+
+**Tujuan:** repo online-mu tersalin ke `Documents/proyek` di laptop.
+
+`git clone` artinya **menyalin repo dari GitHub ke laptop**, lengkap dengan riwayatnya, dan sekaligus mengingat alamat
+asalnya (supaya nanti `git push` tahu harus mengirim ke mana).
+
+**Lakukan**
+1. Di halaman repo barumu di GitHub, klik tombol hijau **Code** → tab **HTTPS** → klik ikon **salin** (dua kotak)
+   di samping alamat yang berakhiran `.git`.
+
+   ![Tombol Code, tab HTTPS, dan ikon salin alamat repo](docs/img/code-https.png)
+
+2. Buka Git Bash, masuk ke folder kerjamu, lalu clone:
+   ```bash
+   cd ~/Documents/proyek
+   git clone https://github.com/<username>/web-profil-<namapanggilan>.git
+   # tempel alamat yang kamu salin (Shift+Insert), lalu Enter
+   ```
+3. Lihat hasilnya:
+   ```bash
+   ls
+   # terlihat: web-profil-<namapanggilan>   ← folder baru hasil clone
+   cd web-profil-<namapanggilan>
+   ls
+   # terlihat: LICENSE  README.md  css  docs  img  index.html
+   ```
+
+**Cek berhasil:** muncul folder baru `Documents/proyek/web-profil-<namapanggilan>` berisi berkas yang sama dengan di
+GitHub. Terminal menampilkan `(main)` di ujung baris, artinya kamu sedang berada di dalam repo Git.
+
+**Kalau macet**
+- *`fatal: repository ... not found`*: alamat salah ketik, atau repo masih Private dan kamu belum login. Salin ulang
+  alamat dari tombol **Code**.
+- *`fatal: destination path ... already exists`*: kamu sudah pernah clone. Cukup `cd web-profil-<namapanggilan>`.
+
+### 3.2 Buka proyek di VS Code
+
+**Tujuan:** melihat dan mengubah berkas repo di VS Code.
+
+**Lakukan** — pilih salah satu:
+- Dari terminal yang sedang berada di folder repo:
+  ```bash
+  code .
+  # "." artinya "folder ini"
+  ```
+- Atau dari VS Code: menu **File → Open Folder…** → pilih `Documents/proyek/web-profil-<namapanggilan>` →
+  **Select Folder**. Bila muncul pertanyaan "Do you trust the authors…", klik **Yes, I trust the authors**.
+
+**Kenali panel VS Code**
+
+![Ilustrasi: panel Explorer, editor, dan terminal di VS Code](docs/img/ilustrasi-vscode-panel.png)
+
+- **Explorer** (kiri): daftar berkas dan folder. Klik berkas untuk membukanya.
+- **Editor** (tengah): tempat mengubah isi berkas. Titik bulat di tab berarti ada perubahan yang **belum disimpan**.
+- **Terminal** (bawah, dari menu **Terminal → New Terminal**): terminal yang sudah berada di folder repo.
+
+**Cek berhasil:** di panel Explorer terlihat `README.md`, `index.html`, folder `css`, `docs`, dan `img`.
+
+**Kalau macet**
+- *`code: command not found`*: pilihan "Add to PATH" tidak tercentang saat memasang VS Code. Pakai cara
+  **File → Open Folder**, atau pasang ulang VS Code dengan pilihan itu.
+
+### 3.3 Siklus harian: ubah, simpan, status, add, commit, push
+
+Lima perintah ini kamu pakai di setiap modul. Pelajari artinya sekali, lalu ulangi.
+
+| Langkah | Diketik di | Artinya | Kenapa |
+|---|---|---|---|
+| ubah + **Ctrl+S** | editor VS Code | menyimpan berkas di laptop | Git hanya melihat berkas yang sudah disimpan |
+| `git status` | terminal, di folder repo | "berkas mana yang berubah?" | memastikan perubahanmu terdeteksi |
+| `git add <berkas>` | terminal | menandai berkas untuk ikut commit | kamu memilih perubahan mana yang disimpan |
+| `git commit -m "pesan"` | terminal | membuat titik simpan dengan pesan | riwayat yang bisa dibaca pemeriksa |
+| `git push` | terminal | mengirim commit ke GitHub | supaya salinan online sama dengan laptop |
+
+### 3.4 Commit pertamamu (SK-0)
+
+**Tujuan:** README-mu memuat nama dan satu kalimat tentang dirimu, tersimpan sebagai commit `SK-0`, dan terlihat di GitHub.
+
+**Lakukan**
+1. Di VS Code, buka `README.md`. Di baris paling atas, ganti `Nama Kamu` dengan namamu.
+2. Di bawah **## Tentang saya**, ganti `Satu kalimat tentang dirimu.` dengan kalimatmu sendiri.
+   Contoh: `Saya siswa SMK jurusan TKJ yang sedang belajar membuat halaman profil dan menulis dokumentasi.`
+3. Tekan **Ctrl+S**.
+4. Di terminal (folder repo):
+   ```bash
+   git status
+   ```
+   Terlihat `modified:   README.md` berwarna merah: Git tahu berkas itu berubah, tetapi belum ditandai.
+5. Tandai berkasnya:
+   ```bash
+   git add README.md
+   git status
+   ```
+   Sekarang `modified:   README.md` berwarna hijau: siap ikut commit.
+6. Buat commit:
+   ```bash
+   git commit -m "SK-0: Repo pertama saya"
+   ```
+   Terlihat ringkasan seperti `[main 1a2b3c4] SK-0: Repo pertama saya` dan `1 file changed`.
+7. Kirim ke GitHub:
+   ```bash
+   git push
+   ```
+   **Pertama kali push**, Windows membuka jendela **Connect to GitHub**. Klik **Sign in with your browser**, lalu di
+   browser klik **Authorize git-ecosystem** (atau masuk dulu ke GitHub bila diminta). Sesudah itu push berlanjut sendiri
+   dan login ini diingat untuk berikutnya.
+
+**Cek berhasil:** terminal menampilkan baris seperti `main -> main`. Buka repo-mu di GitHub dan muat ulang halaman:
+README di bagian bawah halaman menampilkan namamu, dan di atas daftar berkas tertulis `SK-0: Repo pertama saya`.
+
+**Kalau macet**
+- *`nothing to commit, working tree clean`*: berkas belum disimpan (**Ctrl+S**) atau kamu mengubah berkas di folder lain.
+- *`Author identity unknown`*: `git config` belum dijalankan. Kerjakan [1.5](#15-kenalkan-dirimu-ke-git-git-config).
+- *Login gagal / `Permission denied` / `403`*: lihat [Kalau macet](#kalau-macet).
+
+**Commit:** `SK-0: Repo pertama saya`
+
+### 3.5 Melihat riwayat di GitHub
+
+**Tujuan:** tahu cara melihat semua commit-mu, seperti yang dilakukan pemeriksa.
+
+**Lakukan**
+1. Di halaman repo, klik tulisan **commits** (jam kecil dengan angka, di kanan atas daftar berkas).
+2. Terlihat daftar commit terbaru di atas, masing-masing dengan pesan, nama, dan waktu.
+3. Klik salah satu pesan commit: terlihat baris yang ditambah (hijau) dan dihapus (merah).
+4. Di terminal, riwayat yang sama bisa dilihat dengan:
+   ```bash
+   git log --oneline
+   # contoh: 1a2b3c4 (HEAD -> main, origin/main) SK-0: Repo pertama saya
+   ```
+
+![Riwayat commit di GitHub](docs/img/riwayat-commit.png)
+
+**Cek berhasil:** commit `SK-0: Repo pertama saya` ada di daftar, dengan nama akun GitHub-mu.
+
+**Kalau macet**
+- *Nama di commit bukan namamu / tanpa foto*: surel di `git config` berbeda dengan surel akun GitHub. Perbaiki
+  ([1.5](#15-kenalkan-dirimu-ke-git-git-config)); commit berikutnya akan tercatat benar.
+
+### 3.6 Latihan: perbaikan kecil sebagai commit kedua
+
+**Tujuan:** mengulang siklus sekali lagi sampai lancar.
+
+**Lakukan**
+1. Perbaiki satu hal kecil di `README.md`, misalnya salah ketik atau kalimat yang kurang jelas. Simpan (**Ctrl+S**).
+2. Ulangi siklusnya:
+   ```bash
+   git status
+   git add README.md
+   git commit -m "SK-0: perbaiki kalimat tentang saya"
+   git push
+   ```
+
+**Cek berhasil:** di GitHub, daftar commit memuat dua commit SK-0, yang terbaru di atas.
+
+### 3.7 git pull: ambil perubahan dari GitHub
+
+**Tujuan:** laptopmu mendapat perubahan yang dibuat langsung di GitHub (mis. lewat github.dev atau tombol edit).
+
+**Lakukan**
+1. Di GitHub, buka `README.md` → ikon pensil (**Edit this file**) → tambahkan satu kata → **Commit changes…** →
+   isi pesan `SK-0: coba ubah dari GitHub` → **Commit changes**.
+2. Di terminal laptop:
+   ```bash
+   git pull
+   ```
+
+**Cek berhasil:** terminal menampilkan `1 file changed`, dan `README.md` di VS Code ikut berubah.
+
+> **Kebiasaan baik:** jalankan `git pull` setiap kali mulai bekerja, terutama bila kamu juga memakai github.dev atau
+> laptop lain. Ini mencegah galat `rejected (fetch first)` saat push.
+
+---
+
+## 4. Halaman profil siap pakai
+
+`index.html` dan `css/style.css` **sudah jadi**. Kamu cukup mengganti teks, tautan, dan foto. Halaman ini netral bidang:
+cocok untuk web, data, jaringan, FTTH, digital marketing, dan bidang lain.
+
+### 4.1 Ganti teks dan foto
+
+**Tujuan:** halaman profil berisi nama, judul singkat, dan fotomu.
+
+**Lakukan**
+1. Di VS Code, buka `index.html`. Cari baris yang diawali catatan `GANTI:`.
+2. Ganti hanya **teks di antara tanda `>` dan `<`**:
+   ```html
+   <h1>Nama Kamu</h1>
+   ```
+   menjadi
+   ```html
+   <h1>Rina Andini</h1>
+   ```
+   Lakukan juga untuk `<title>`, judul singkat, bagian **Tentang saya**, dan **Keahlian**.
+3. **Foto:** simpan fotomu (wajah jelas, latar rapi) ke folder `img` dengan nama `foto.jpg`. Lalu di `index.html` ubah
+   `src="img/foto.svg"` menjadi `src="img/foto.jpg"`, dan isi `alt="Foto Rina Andini"`.
+   Belum mau memakai foto? Biarkan ilustrasinya.
+4. Tidak wajib: ganti warna utama di `css/style.css` pada baris `--warna-utama`.
+5. Simpan semua berkas (**Ctrl+S**).
+
+**Kalau macet**
+- *Halaman berantakan sesudah diubah*: ada tanda `<`, `>`, atau `"` yang ikut terhapus. Tekan **Ctrl+Z** sampai
+  kembali, lalu ubah teksnya saja.
+- *Foto tidak muncul*: nama berkas tidak sama persis. `foto.JPG` dan `foto.jpg` dianggap berbeda. Ganti nama berkas
+  menjadi huruf kecil semua.
+
+### 4.2 Melihat hasil di laptop
+
+**Tujuan:** melihat halaman sebelum dikirim ke GitHub.
+
+**Lakukan** — pilih salah satu:
+- **Klik dua kali** `index.html` di File Explorer: halaman terbuka di browser. Sesudah mengubah dan menyimpan berkas,
+  tekan **F5** di browser untuk melihat perubahan.
+- Atau pasang ekstensi **Live Server** di VS Code (ikon kotak-kotak **Extensions** di kiri → cari `Live Server` →
+  **Install**), lalu klik kanan `index.html` → **Open with Live Server**. Halaman diperbarui sendiri setiap kali kamu
+  menyimpan.
+
+**Cek berhasil:** namamu, judul singkat, dan fotomu tampil. Perkecil jendela browser: tampilan menyesuaikan lebar layar.
 
 **Commit**
 ```bash
-git add index.html
-git commit -m "Sesi 1: kerangka HTML semantik header, tentang, keahlian, proyek, kontak"
+git status
+git add index.html img
+git commit -m "SK-0: halaman profil berisi nama dan foto"
 git push
 ```
 
-### 1.2 🟢 Tampilan dengan CSS terpisah
+### 4.3 Terbitkan dengan GitHub Pages
 
-**Tujuan:** tampilan diatur di `css/style.css`, bukan di dalam HTML.
+**Tujuan:** halaman profilmu bisa dibuka siapa pun di `https://<username>.github.io/web-profil-<namapanggilan>/`.
 
-**Lakukan** — di `css/style.css`, bagian 1:
-```css
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  line-height: 1.6;
-  color: #222;
-}
-
-section {
-  padding: 2rem 1rem;
-  max-width: 900px;
-  margin: 0 auto;
-}
-```
-Jangan memakai atribut `style="..."` di HTML. Semua aturan tampilan masuk ke berkas CSS.
-
-**Cek berhasil:** sesudah disimpan dan browser di-refresh (Ctrl+F5), huruf dan jarak berubah.
-
-**Kalau macet**
-- *CSS tidak berpengaruh*: periksa `<link rel="stylesheet" href="css/style.css">` di `<head>`, nama folder `css` dan berkas `style.css` (huruf kecil).
-- *Perubahan tidak muncul*: browser memakai salinan lama. Tekan Ctrl+F5.
-- *Hanya sebagian yang berubah*: ada aturan yang salah ketik (kurang `;` atau `}`). Lihat garis merah di VS Code.
-
-**Commit:** `git commit -am "Sesi 1: gaya dasar di css/style.css"`
-
-### 1.3 🟢 Header dan navigasi dengan flexbox
-
-**Tujuan:** nama dan menu berada dalam satu baris yang rapi.
-
-**Lakukan** — bagian 2 `style.css`:
-```css
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  padding: 1rem;
-}
-
-nav ul {
-  display: flex;
-  gap: 1rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-```
-
-**Cek berhasil:** nama di kiri, menu berjajar di kanan, tanpa titik daftar.
-
-**Kalau macet**
-- *Menu tetap menurun ke bawah*: `display: flex` dipasang di `nav`, bukan di `nav ul`. Flexbox berlaku untuk anak langsung elemen yang diberi `display: flex`.
-- *Masih ada titik di depan menu*: tambahkan `list-style: none` pada `nav ul`.
-- *Semua menempel*: tambahkan `gap`.
-
-**Commit:** `git commit -am "Sesi 1: header dan navigasi flexbox"`
-
-### 1.4 🟢 Responsif untuk HP
-
-**Tujuan:** halaman tetap enak dibaca di layar selebar HP.
-
-**Lakukan** — bagian 4 `style.css`:
-```css
-@media (max-width: 600px) {
-  header {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  nav ul {
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-}
-```
-
-**Cek berhasil:** Inspect → ikon HP/tablet (Toggle device toolbar) → pilih ukuran HP. Menu tersusun ke bawah, tidak ada teks yang terpotong, tidak ada geser ke samping.
-
-**Kalau macet**
-- *Tampilan HP sama dengan laptop*: baris `<meta name="viewport" ...>` di `<head>` hilang.
-- *Ada geser ke samping*: gambar terlalu lebar. Tambahkan `img { max-width: 100%; height: auto; }`.
-- *Aturan `@media` tidak jalan*: kurung kurawal `{ }` milik `@media` belum ditutup.
-
-**Commit:** `git commit -am "Sesi 1: tampilan responsif untuk HP"`
-
-### 1.5 🟢 Rapi: folder, nama, indentasi
-
-**Tujuan:** orang lain bisa membaca kode dan folder-mu dengan mudah.
+GitHub Pages adalah layanan gratis GitHub yang menerbitkan `index.html` di repo-mu sebagai halaman web.
 
 **Lakukan**
-- Nama berkas dan folder huruf kecil, tanpa spasi (`foto-profil.jpg`, bukan `Foto Profil.JPG`).
-- Gambar masuk folder `img/` (buat sendiri). CSS hanya di `css/`, JavaScript hanya di `js/`.
-- Indentasi konsisten 2 spasi. Di VS Code: **Format Document** (Shift+Alt+F).
-- Beri komentar singkat pada bagian CSS yang tidak langsung jelas.
+1. Di GitHub, buka repo-mu → **Settings** (ikon roda gigi di deretan menu atas repo).
+2. Di menu kiri, klik **Pages**.
+3. Pada **Build and deployment → Source**, pilih **Deploy from a branch**.
+4. Pada **Branch**, pilih **main** dan folder **/ (root)**, lalu klik **Save**.
 
-**Cek berhasil:** di GitHub, daftar berkas repo-mu rapi dan semua tautan gambar tampil.
+   ![Ilustrasi: Settings → Pages → Deploy from a branch → main → / (root) → Save](docs/img/ilustrasi-pages-settings.png)
+
+5. Tunggu 1–2 menit, lalu muat ulang halaman **Settings → Pages**. Di bagian atas muncul
+   **"Your site is live at https://<username>.github.io/web-profil-<namapanggilan>/"**. Klik **Visit site**.
+
+**Cek berhasil:** halaman profilmu terbuka di alamat itu, juga dari HP. Setiap `git push` berikutnya ikut memperbarui
+halaman ini dalam 1–2 menit.
 
 **Kalau macet**
-- *Gambar tidak muncul di GitHub Pages tetapi muncul di laptop*: huruf besar-kecil nama berkas berbeda (`Foto.jpg` vs `foto.jpg`). Server membedakan keduanya.
-- *Format Document tidak bekerja*: pilih bahasa berkas di pojok kanan bawah VS Code (HTML/CSS).
-
-**Commit:** `git commit -am "Sesi 1: rapikan struktur folder dan indentasi"`
-
-### 1.6 🟢 Personalisasi wajib
-
-**Tujuan:** halaman ini jelas milikmu, bukan salinan templat.
-
-**Lakukan**
-- Isi **Tentang saya**, **Keahlian**, dan minimal satu **Proyek** dengan data dirimu sendiri.
-- Pilih **warna utama** dan **font** sendiri (ubah di `style.css`), lalu catat alasannya dalam satu komentar CSS.
-- Tambahkan satu foto atau ilustrasi milikmu (atau gambar berlisensi bebas, sebutkan sumbernya).
-
-**Cek berhasil:** jika halamanmu disandingkan dengan halaman teman, keduanya jelas berbeda isi dan tampilannya.
-
-**Commit:** `git commit -am "Sesi 1: personalisasi isi, warna, dan font"`
-
-### Prompt tanya AI (Sesi 1)
-> "Saya membuat header dengan `display: flex` di `nav`, tetapi menu tetap tersusun ke bawah. Ini kode CSS saya: [tempel
-> kode]. Tolong jelaskan **kenapa** ini terjadi tanpa menuliskan ulang kode saya."
-
-### Daftar periksa Sesi 1
-- [ ] Satu `<h1>`, judul bagian `<h2>`, elemen semantik dipakai sesuai fungsi
-- [ ] Semua gambar punya `alt`
-- [ ] CSS hanya di `css/style.css` (tanpa `style="..."`)
-- [ ] Header dan menu memakai flexbox
-- [ ] Tampilan HP rapi (diuji di Toggle device toolbar)
-- [ ] Nama berkas huruf kecil tanpa spasi, indentasi rapi
-- [ ] Isi, warna, dan font milik sendiri
-- [ ] Minimal 5 commit dengan pesan yang jelas, sudah di-push
-
-### Kirim Tugas Mingguan Pertemuan 1
-Salin tautan commit terakhirmu (GitHub → **Commits** → klik commit → salin alamatnya), lalu tulis 2–3 kalimat refleksi: apa yang
-berhasil, apa yang macet, apa yang akan dicoba berikutnya.
+- *404 "There isn't a GitHub Pages site here"*: tunggu beberapa menit lagi; pastikan Source = main dan / (root); pastikan
+  nama berkas tepat `index.html` (huruf kecil) di akar repo; repo harus **Public**.
+- *Tampilan tanpa warna/gaya*: folder `css` atau berkas `style.css` berganti nama. Kembalikan ke `css/style.css`.
 
 ---
 
-## Sesi 2: Formulir dan validasi
+## 5. Markdown dasar untuk README
 
-Rujukan belajar unit: J.620100.005.01, J.620100.010.01, J.620100.017.02 (lihat [Lampiran](#unit-skkni--bagian-proyek)).
+README ditulis dengan **Markdown**: teks biasa dengan beberapa tanda sederhana, yang ditampilkan rapi oleh GitHub.
 
-Mulai sesi ini kamu membutuhkan **PHP**. Jalankan XAMPP (Apache **Start**), lalu pindahkan atau clone repo-mu ke
-`C:\xampp\htdocs\` supaya bisa dibuka di `http://localhost/web-profil-<namapanggilan>/`.
+| Kamu tulis | Tampil sebagai |
+|---|---|
+| `# Judul besar` | judul tingkat 1 |
+| `## Judul bagian` | judul tingkat 2 |
+| `**tebal**` | **tebal** |
+| `- butir` | daftar berbutir |
+| `1. langkah` | daftar bernomor |
+| `[teks tautan](https://alamat)` | [teks tautan](https://github.com) |
+| `![keterangan gambar](docs/img/gambar.png)` | gambar dari folder repo |
 
-### 2.1 🟢 Formulir kontak dengan label
+**Contoh sebelum dan sesudah** (bagian "Profil profesional" README):
 
-**Tujuan:** formulir kontak yang jelas: setiap isian punya label dan jenis input yang tepat.
-
-**Lakukan** — di `<section id="kontak">`:
-```html
-<h2>Kontak</h2>
-<form id="form-kontak" action="proses.php" method="post" novalidate>
-  <label for="nama">Nama</label>
-  <input type="text" id="nama" name="nama" required minlength="2" maxlength="80">
-
-  <label for="email">Email</label>
-  <input type="email" id="email" name="email" required>
-
-  <label for="pesan">Pesan</label>
-  <textarea id="pesan" name="pesan" required minlength="10" maxlength="1000"></textarea>
-
-  <p id="pesan-galat" role="alert"></p>
-  <button type="submit">Kirim</button>
-</form>
+Sebelum:
+```markdown
+## Profil profesional
+- Halaman profil: https://USERNAME.github.io/web-profil-NAMA/
 ```
-- `for` pada `<label>` harus sama dengan `id` pada input. Dengan begitu, klik label memindahkan kursor ke isian.
-- `name` adalah nama yang diterima PHP. `id` dipakai label dan JavaScript.
-- `novalidate` mematikan pesan bawaan browser supaya pesan validasi datang dari JavaScript-mu (2.2). Atribut `required`,
-  `minlength`, dan `type="email"` tetap dipakai sebagai aturan.
-
-**Cek berhasil:** buka `http://localhost/web-profil-<namapanggilan>/`. Klik tulisan "Email": kursor pindah ke kotak email.
-
-**Kalau macet**
-- *Halaman `localhost` tidak terbuka*: Apache belum Start di XAMPP, atau folder repo tidak berada di dalam `htdocs`.
-- *Klik label tidak memindahkan kursor*: `for="..."` dan `id="..."` berbeda ejaan.
-- *Formulir tampil berantakan*: label dan input berjajar. Di CSS, beri `label { display: block; margin-top: 1rem; }`
-  dan `input, textarea { width: 100%; }`.
-
-**Commit:** `git commit -am "Sesi 2: formulir kontak dengan label dan jenis input"`
-
-### 2.2 🟢 Validasi di browser dengan JavaScript
-
-**Tujuan:** pengguna mendapat pesan yang jelas sebelum data dikirim.
-
-**Lakukan** — di `js/app.js`:
-```js
-const form = document.getElementById("form-kontak");
-const galat = document.getElementById("pesan-galat");
-
-function periksa(data) {
-  const salah = [];
-  if (data.nama.trim().length < 2) salah.push("Nama minimal 2 huruf.");
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email)) salah.push("Format email belum benar.");
-  if (data.pesan.trim().length < 10) salah.push("Pesan minimal 10 huruf.");
-  return salah;
-}
-
-form.addEventListener("submit", (event) => {
-  const data = {
-    nama: form.nama.value,
-    email: form.email.value,
-    pesan: form.pesan.value,
-  };
-  const salah = periksa(data);
-  if (salah.length > 0) {
-    event.preventDefault();          // batalkan pengiriman
-    galat.textContent = salah.join(" ");
-  } else {
-    galat.textContent = "";
-  }
-});
+Sesudah:
+```markdown
+## Profil profesional
+- Halaman profil: https://rinaandini.github.io/web-profil-rina/
+- Profil BuktiKarya: https://buktikarya.id/contributors/rina-andini
 ```
-Tulis sendiri pesan galatnya dengan bahasamu. Jangan hanya "Error".
 
-**Cek berhasil**
-- Klik **Kirim** dengan isian kosong: muncul pesan, halaman tidak berpindah.
-- Isi dengan benar: halaman berpindah ke `proses.php` (masih kosong; diisi di 2.3).
+Aturan kecil yang sering terlupa:
+- Beri **satu baris kosong** sebelum dan sesudah daftar, tabel, dan blok kode.
+- Nama berkas gambar huruf kecil tanpa spasi, mis. `docs/img/tampilan-hp.png`.
+- Lihat hasilnya di VS Code dengan **Ctrl+Shift+V** (pratinjau Markdown) sebelum commit.
 
-**Kalau macet**
-- *Tidak terjadi apa pun saat Kirim*: buka Inspect → **Console**. Pesan merah seperti `form is null` berarti
-  `id="form-kontak"` di HTML berbeda dengan yang dicari di JavaScript.
-- *Pesan muncul tetapi halaman tetap berpindah*: `event.preventDefault()` tidak terpanggil, biasanya karena salah ketik
-  nama fungsi atau kurung.
-- *Perubahan `app.js` tidak berpengaruh*: tekan Ctrl+F5, dan pastikan `<script src="js/app.js">` ada sebelum `</body>`.
+---
 
-**Commit:** `git commit -am "Sesi 2: validasi formulir di sisi klien"`
+## SK-1 Standar Artikel & Blog
 
-### 2.3 🟢 `proses.php`: terima, validasi ulang, simpan ke berkas
+**Tujuan:** artikel pendek pertamamu terbit di blog, dan kerangkanya tersimpan di repo.
 
-**Tujuan:** server memeriksa ulang data dan menyimpannya ke `data/pesan.json`.
+**Yang dikerjakan**
+1. Kerjakan kuis Modul 1 di kursus Standar Karya.
+2. Buka `docs/artikel.md`. Isi judul dan [kerangka 5 kalimat](#ide-artikel-kerangka-5-kalimat).
+3. Kembangkan kerangka itu menjadi artikel di blog pribadi (Blogspot, Medium, WordPress, atau lainnya), sertakan satu
+   tangkapan layar halaman profilmu atau repo-mu. Terbitkan.
+4. Tulis tautan artikel yang terbit di `docs/artikel.md` dan di README bagian **Artikel saya**.
 
-**Lakukan** — di `proses.php`:
-```php
-<?php
-if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    http_response_code(405);
-    exit('Halaman ini hanya menerima kiriman formulir.');
-}
-
-$nama  = trim($_POST['nama']  ?? '');
-$email = trim($_POST['email'] ?? '');
-$pesan = trim($_POST['pesan'] ?? '');
-
-$salah = [];
-if (mb_strlen($nama) < 2)                        $salah[] = 'Nama minimal 2 huruf.';
-if (!filter_var($email, FILTER_VALIDATE_EMAIL))   $salah[] = 'Format email belum benar.';
-if (mb_strlen($pesan) < 10)                      $salah[] = 'Pesan minimal 10 huruf.';
-
-$berkas = __DIR__ . '/data/pesan.json';
-if (!$salah) {
-    $semua = file_exists($berkas) ? json_decode(file_get_contents($berkas), true) : [];
-    $semua[] = ['nama' => $nama, 'email' => $email, 'pesan' => $pesan, 'waktu' => date('c')];
-    file_put_contents($berkas, json_encode($semua, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE), LOCK_EX);
-}
-?>
-<!DOCTYPE html>
-<html lang="id">
-<head><meta charset="UTF-8"><title>Pesan</title><link rel="stylesheet" href="css/style.css"></head>
-<body>
-<main>
-  <?php if ($salah): ?>
-    <h1>Pesan belum terkirim</h1>
-    <ul><?php foreach ($salah as $s): ?><li><?= htmlspecialchars($s) ?></li><?php endforeach; ?></ul>
-  <?php else: ?>
-    <h1>Terima kasih, <?= htmlspecialchars($nama) ?></h1>
-    <p>Pesanmu sudah disimpan.</p>
-  <?php endif; ?>
-  <p><a href="index.html#kontak">Kembali</a></p>
-</main>
-</body>
-</html>
-```
-Kenapa validasi dua kali? JavaScript bisa dimatikan atau dilewati. Hanya pemeriksaan di server yang bisa dipercaya.
-`htmlspecialchars` mencegah isian berisi kode HTML ikut dijalankan di halaman.
-
-**Cek berhasil**
-- Kirim formulir yang benar: tampil "Terima kasih, <nama>", dan berkas `data/pesan.json` muncul berisi pesanmu.
-- Uji server tanpa JavaScript: hapus sementara `novalidate`, matikan JavaScript (Inspect → ⋮ → Settings → Disable
-  JavaScript), kirim isian salah. PHP tetap menolak dengan daftar galat.
-
-**Kalau macet**
-- *Browser menampilkan isi kode PHP*: halaman dibuka sebagai berkas (`file:///...`), bukan lewat `http://localhost/...`.
-- *`Permission denied` saat menyimpan*: folder `data/` tidak bisa ditulis. Pastikan folder ada (ada `.gitkeep`) dan
-  tidak dibuka sebagai read-only.
-- *`Call to undefined function mb_strlen()`*: ekstensi `mbstring` mati. Di XAMPP: Config → php.ini → hapus `;` di depan
-  `extension=mbstring`, lalu Restart Apache.
+**Berkas yang diisi:** `docs/artikel.md`; README bagian **Artikel saya**.
 
 **Commit**
 ```bash
-git add proses.php
-git commit -m "Sesi 2: proses.php memvalidasi ulang dan menyimpan ke data/pesan.json"
+git add docs/artikel.md README.md
+git commit -m "SK-1: Standar Artikel & Blog"
+git push
 ```
-> **Jangan commit `data/pesan.json`** berisi pesan orang lain. Tambahkan berkas `.gitignore` berisi baris `data/pesan.json`.
-> Commit `.gitignore`-nya: `git add .gitignore && git commit -m "Sesi 2: abaikan data pesan"`.
 
-### 2.4 🟢 Personalisasi wajib
+**Yang ditempel di BuktiKarya:** buka BuktiKarya → **Beranda** → ubin **Standar Karya** → Modul 1 → isian
+**Artikel di Blog Pribadi** → tempel **tautan artikel yang sudah terbit** (bukan tautan repo) → **Kirim**.
+(Bila organisasimu mengaktifkan **Artikel di Blog Edusoft**, ikuti petunjuk di isian itu.)
 
-**Tujuan:** formulir dan pesan sesuai dirimu.
+**Contoh hasil yang benar**
 
-**Lakukan**
-- Tambahkan satu isian milikmu sendiri yang masuk akal untuk web profilmu (mis. "Keperluan" berupa `<select>`:
-  kerja sama, pertanyaan, lainnya). Validasi isian itu di JavaScript **dan** di PHP.
-- Tulis ulang semua pesan galat dan pesan terima kasih dengan gayamu.
-- Rapikan tampilan formulir dengan warna halamanmu.
+![Contoh SK-1: README bagian Artikel saya dan commit SK-1 di riwayat](docs/img/sk-1-artikel.png)
 
-**Cek berhasil:** isian baru ikut tersimpan di `data/pesan.json`, dan isian kosong ditolak di browser maupun server.
-
-**Commit:** `git commit -am "Sesi 2: isian keperluan + validasi klien dan server"`
-
-### Prompt tanya AI (Sesi 2)
-> "Kenapa formulir saya tetap perlu divalidasi di PHP padahal sudah divalidasi dengan JavaScript? Jelaskan dengan contoh
-> serangan sederhana, tanpa menuliskan kode untuk saya."
-
-### Daftar periksa Sesi 2
-- [ ] Setiap isian punya `<label for>` yang cocok dengan `id`
-- [ ] Validasi JavaScript menampilkan pesan dan membatalkan kiriman yang salah
-- [ ] `proses.php` memeriksa ulang semua isian
-- [ ] Data tersimpan di `data/pesan.json`; berkas itu tidak di-commit (`.gitignore`)
-- [ ] Keluaran memakai `htmlspecialchars`
-- [ ] Satu isian tambahan milik sendiri, divalidasi di dua sisi
-- [ ] Commit per langkah, sudah di-push
-
-### Kirim Tugas Mingguan Pertemuan 2
-Tautan commit yang memuat formulir, validasi, dan `proses.php`, ditambah refleksi 2–3 kalimat.
-
-### Ide artikel
-Sesudah Sesi 2, tulis artikel pendek dengan [kerangka 5 kalimat](#ide-artikel-yang-saya-bangun-di-sesi-12), lalu
-tautkan di Standar Karya.
+![Contoh isian Standar Karya di BuktiKarya](docs/img/sk-isian-buktikarya.png)
 
 ---
 
-## Jeda: tugas mandiri
+## SK-2 Standar GitHub & LinkedIn Profesional
 
-🟢 **Wajib**
-- [ ] Selesaikan semua daftar periksa Sesi 1 dan Sesi 2.
-- [ ] Uji tampilan HP sekali lagi sesudah formulir ditambahkan.
-- [ ] Baca ulang pesan commit-mu: apakah orang lain paham apa yang berubah di tiap commit?
+**Tujuan:** identitas profesionalmu tersusun dalam tiga lapis yang saling menautkan: profil BuktiKarya, halaman profil
+GitHub Pages, dan LinkedIn.
 
-🔵 **Lanjut**
-- [ ] Mulai jalur database: pasang dan buka **phpMyAdmin** (`http://localhost/phpmyadmin`), lalu baca
-  [3.5](#35--jalur-lanjut-database) lebih dulu.
+### Lapis 1 — Profil publik BuktiKarya sebagai identitas utama
+
+Kenapa yang pertama? Di profil BuktiKarya-lah **bukti terverifikasi** milikmu dikumpulkan: karya yang sudah diperiksa
+dan kemampuan yang sudah diputuskan. Halaman lain cukup menautkan ke sini.
+
+**Lakukan**
+1. Masuk ke BuktiKarya → menu **Profil** (Edit Profil).
+2. **Foto (URL):** tempel tautan foto profilmu. Cara termudah: pakai tautan fotomu di halaman profil GitHub Pages,
+   mis. `https://<username>.github.io/web-profil-<namapanggilan>/img/foto.jpg`.
+3. **Tentang:** kalimat pertama = **judul singkat**, contoh *"Web developer pemula · SMK Negeri Contoh"*. Lanjutkan
+   dengan ringkasan 2–3 kalimat: bidangmu, yang sedang kamu kerjakan, dan yang ingin kamu kuasai. Jangan tulis alamat,
+   nomor HP, atau data keluarga.
+4. **LinkedIn (URL)** dan **GitHub (URL):** isi sesudah Lapis 3, atau sekarang bila sudah punya.
+5. **Bidang** mengikuti kegiatan yang kamu ikuti; tidak perlu diisi sendiri.
+6. Klik **Lihat seperti orang lain melihat** untuk memeriksa tampilan publiknya, lalu salin alamat profilmu
+   (`https://buktikarya.id/contributors/<nama-kamu>`).
+
+> Umurmu di bawah 18 tahun? Apa yang tampil di profil publik mengikuti izin wali. Ikuti saja yang tertulis di layar.
+
+### Lapis 2 — Halaman profil GitHub Pages
+
+**Lakukan**
+1. Di `index.html`, bagian **Profil & kontak**: ganti tautan BuktiKarya dengan alamat profilmu dari Lapis 1, dan
+   tautan GitHub dengan `https://github.com/<username>`.
+2. Di bagian **Karya pilihan**: ganti `USERNAME` dan `NAMA` pada tautan repo dengan milikmu.
+3. Di README bagian **Profil profesional**: isi ketiga tautan (halaman profil, BuktiKarya, LinkedIn).
+4. Sebaliknya, di BuktiKarya → **Profil** → **GitHub (URL)**: tempel alamat halaman profilmu
+   (`https://<username>.github.io/web-profil-<namapanggilan>/`) atau alamat akun GitHub-mu.
+5. Pastikan halaman Pages sudah hidup ([4.3](#43-terbitkan-dengan-github-pages)).
+
+### Lapis 3 — LinkedIn (sangat disarankan)
+
+**Lakukan**
+1. Buat akun di https://www.linkedin.com/ (bila belum punya), atau rapikan yang sudah ada.
+2. **Foto:** foto yang sama dengan halaman profilmu.
+3. **Headline:** judul singkat yang sama, contoh *"Web developer pemula · SMK Negeri Contoh"*.
+4. **About:** ringkasan 2–3 kalimat yang sama dengan BuktiKarya.
+5. **Featured:** di profil LinkedIn klik **Add section → Recommended → Add featured → Add a link**, lalu tambahkan
+   dua tautan: profil BuktiKarya-mu dan repo `web-profil-<namapanggilan>`.
+6. Salin alamat profilmu (bentuknya `https://www.linkedin.com/in/<nama-kamu>`), tempel di README, di `index.html`, dan
+   di BuktiKarya → **Profil** → **LinkedIn (URL)**.
+7. Periksa dari jendela penyamaran (tanpa login) bahwa profilmu bisa dibuka publik.
+
+Nanti setiap hasil terverifikasi bisa kamu bagikan ke LinkedIn langsung dari BuktiKarya.
+
+**Berkas yang diisi:** `index.html` (Profil & kontak, Karya pilihan); README bagian **Profil profesional**.
+
+**Commit**
+```bash
+git add index.html README.md
+git commit -m "SK-2: Standar GitHub & LinkedIn Profesional"
+git push
+```
+
+**Yang ditempel di BuktiKarya** (Beranda → ubin **Standar Karya** → Modul 2):
+- **Tautan tempat karyamu disimpan:** alamat repo `https://github.com/<username>/web-profil-<namapanggilan>`.
+- **Tautan profil profesional:** isi dengan **LinkedIn**. Bila belum punya LinkedIn, sementara isi alamat profil
+  BuktiKarya-mu, lalu ganti dengan LinkedIn begitu sudah ada.
+
+**Contoh hasil yang benar**
+
+![Contoh SK-2: halaman profil GitHub Pages yang hidup](docs/img/sk-2-pages.png)
+
+![Contoh SK-2: README bagian Profil profesional dan commit SK-2 di riwayat](docs/img/sk-2-profil.png)
 
 ---
 
-## Sesi 3: Interaksi halaman
+## SK-3 Standar Project & Dokumentasi
 
-Rujukan belajar unit: J.620100.010.01, J.620100.017.02, J.620100.019.02 (lihat [Lampiran](#unit-skkni--bagian-proyek)).
+**Tujuan:** README repo-mu mengikuti standar dokumentasi project, sehingga orang lain paham isinya tanpa bertanya.
 
-### 3.1 🟢 Daftar proyek dari array dan fungsi
+**Yang dikerjakan**
+1. Kerjakan kuis Modul 3 di kursus Standar Karya.
+2. Hapus **bagian panduan** dari README-mu: semua baris mulai dari garis tebal (`---` ganda) di bawah
+   "Penggunaan AI" sampai akhir berkas. Panduan aslinya tetap ada di repo templat.
+3. Isi README bagian **Proyek ini** dengan lima sub-bagian:
+   ```markdown
+   ## Proyek ini
+   ### Masalah
+   Satu–dua kalimat: kenapa halaman ini dibuat, untuk siapa.
+   ### Fitur
+   - Halaman profil dengan foto, judul singkat, keahlian, dan karya pilihan
+   - Tampilan menyesuaikan layar HP
+   ### Cara menjalankan
+   1. Buka https://<username>.github.io/web-profil-<namapanggilan>/, atau
+   2. Clone repo ini lalu klik dua kali index.html.
+   ### Tangkapan layar
+   ![Tampilan laptop](docs/img/tampilan-laptop.png)
+   ![Tampilan HP](docs/img/tampilan-hp.png)
+   ### Yang saya pelajari
+   - ...
+   ```
+4. Buat dua tangkapan layar halamanmu (laptop dan HP) dan simpan di `docs/img/` dengan nama seperti di atas.
+   Tangkapan di Windows: **Windows+Shift+S** → pilih area → buka aplikasi **Snipping Tool** → **Simpan**.
+   Tampilan HP: di browser tekan **F12** → ikon HP/tablet (**Toggle device toolbar**) → pilih ukuran HP.
 
-**Tujuan:** daftar proyek dibuat oleh JavaScript dari data, bukan ditulis berulang di HTML.
+**Berkas yang diisi:** README bagian **Proyek ini**; `docs/img/tampilan-laptop.png`, `docs/img/tampilan-hp.png`.
 
-**Lakukan** — di `js/app.js` (di bawah kode Sesi 2). Ganti isi array dengan proyekmu sendiri:
-```js
-const proyek = [
-  { judul: "Web profil", deskripsi: "Halaman profil pribadi", tag: ["html", "css"] },
-  // tambahkan proyekmu sendiri
-];
-
-function kartuProyek(p) {
-  const kartu = document.createElement("article");
-  kartu.className = "kartu-proyek";
-  const judul = document.createElement("h3");
-  judul.textContent = p.judul;
-  const isi = document.createElement("p");
-  isi.textContent = p.deskripsi;
-  kartu.append(judul, isi);
-  return kartu;
-}
-
-function tampilkan(daftar) {
-  const wadah = document.getElementById("daftar-proyek");
-  wadah.replaceChildren(...daftar.map(kartuProyek));
-}
-
-tampilkan(proyek);
-```
-Di `index.html`, dalam `<section id="proyek">`, tambahkan `<h2>Proyek</h2>` dan `<div id="daftar-proyek"></div>`.
-Pakai `textContent`, bukan `innerHTML`, untuk teks dari data.
-
-**Cek berhasil:** kartu proyek tampil sebanyak isi array. Tambah satu objek di array → refresh → kartu bertambah.
-
-**Kalau macet**
-- *Tidak ada kartu, Console: `Cannot read properties of null`*: `id="daftar-proyek"` belum ada di HTML, atau ejaannya beda.
-- *Kartu tampil tanpa gaya*: tambahkan aturan `.kartu-proyek` di CSS (mis. border, padding, flex untuk wadahnya).
-- *`SyntaxError`*: koma di antara objek array terlupa, atau kurung kurawal belum ditutup.
-
-**Commit:** `git commit -am "Sesi 3: daftar proyek dari array dan fungsi"`
-
-### 3.2 🟢 Event: saring proyek dengan tombol
-
-**Tujuan:** isi halaman berubah ketika pengguna menekan tombol.
-
-**Lakukan** — di HTML, di atas `#daftar-proyek`:
-```html
-<div id="saring">
-  <button type="button" data-tag="semua">Semua</button>
-  <button type="button" data-tag="html">HTML</button>
-  <button type="button" data-tag="css">CSS</button>
-</div>
-```
-Di `app.js`:
-```js
-document.getElementById("saring").addEventListener("click", (event) => {
-  const tag = event.target.dataset.tag;
-  if (!tag) return;
-  const hasil = tag === "semua" ? proyek : proyek.filter((p) => p.tag.includes(tag));
-  tampilkan(hasil);
-});
+**Commit**
+```bash
+git add README.md docs/img
+git commit -m "SK-3: Standar Project & Dokumentasi"
+git push
 ```
 
-**Cek berhasil:** klik "CSS" → hanya proyek bertag `css` yang tampil. Klik "Semua" → semua kembali.
+**Yang ditempel di BuktiKarya:** tidak ada (Modul 3 hanya kuis). Pemeriksa melihat hasilnya langsung di README.
 
-**Kalau macet**
-- *Klik tidak berpengaruh*: `data-tag` di HTML dan isi `tag` di array berbeda (mis. `CSS` vs `css`).
-- *Semua hilang saat menyaring*: properti `tag` di salah satu objek tidak berupa array (`["css"]`).
-- *Error `proyek is not defined`*: kode saring berada di atas deklarasi `const proyek`. Pindahkan ke bawahnya.
+**Contoh hasil yang benar**
 
-**Commit:** `git commit -am "Sesi 3: saring proyek dengan event klik"`
-
-### 3.3 🟢 Satu library lewat CDN
-
-**Tujuan:** memilih, memasang, dan mencatat satu library siap pakai.
-
-**Lakukan**
-1. Pilih **satu** library yang memang berguna untuk halamanmu, mis. ikon (Bootstrap Icons, Lucide) atau galeri foto (GLightbox).
-2. Di halaman resmi library, salin tautan CDN **dengan nomor versi** (bukan `latest`). Contoh pola:
-   ```html
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-   ```
-3. Pakai di halaman (mis. ikon di menu kontak).
-4. Buat bagian **"Library yang dipakai"** di README repo-mu: nama, versi, alasan memilih, tautan dokumentasi, dan cara
-   memperbarui versinya (ganti nomor versi di tautan CDN, uji ulang halaman).
-
-**Cek berhasil:** library tampil di halaman; Inspect → **Network** menunjukkan berkas library dimuat (status 200).
-
-**Kalau macet**
-- *Tidak tampil, Network 404*: nomor versi atau alamat salah ketik. Salin ulang dari dokumentasi resmi.
-- *Tampil di laptop tetapi tidak di HP*: tidak ada internet, atau memakai `http://` alih-alih `https://`.
-- *Bentrok gaya*: library mengubah font/warna. Muat CSS library **sebelum** `css/style.css` supaya gayamu menang.
-
-**Commit:** `git commit -am "Sesi 3: library ikon v1.11.3 lewat CDN + catatan di README"`
-
-### 3.4 🟢 Ambil data JSON dengan `fetch()`
-
-**Tujuan:** data proyek dibaca dari berkas JSON, dengan pesan saat memuat, kosong, dan galat.
-
-**Lakukan**
-1. Pindahkan isi array proyek ke berkas `data/proyek.json` (format JSON: kunci dan teks memakai tanda kutip ganda).
-2. Ganti `tampilkan(proyek);` dengan:
-   ```js
-   let proyek = [];
-   async function muatProyek() {
-     const wadah = document.getElementById("daftar-proyek");
-     wadah.textContent = "Memuat proyek…";
-     try {
-       const res = await fetch("data/proyek.json");
-       if (!res.ok) throw new Error("HTTP " + res.status);
-       proyek = await res.json();
-       if (proyek.length === 0) {
-         wadah.textContent = "Belum ada proyek.";
-         return;
-       }
-       tampilkan(proyek);
-     } catch (err) {
-       wadah.textContent = "Daftar proyek gagal dimuat. Coba muat ulang halaman.";
-       console.error(err);
-     }
-   }
-   muatProyek();
-   ```
-   (Ubah `const proyek = [...]` di 3.1 menjadi `let proyek = []` di atas.)
-
-**Cek berhasil**
-- Proyek tampil dari `data/proyek.json`.
-- Ganti sementara nama berkas di `fetch` menjadi salah → muncul pesan galat. Kosongkan array di JSON → "Belum ada proyek."
-
-**Kalau macet**
-- *Galat `CORS` / `Failed to fetch`*: halaman dibuka sebagai berkas (`file:///`). Buka lewat `http://localhost/...`.
-- *`Unexpected token` di JSON*: JSON tidak menerima koma terakhir atau tanda kutip tunggal.
-- *Data lama tetap tampil*: Ctrl+F5.
-
-**Commit:** `git commit -am "Sesi 3: data proyek dari JSON dengan fetch + keadaan memuat/kosong/galat"`
-
-### 3.5 🔵 Jalur lanjut: database
-
-**Tujuan:** pesan formulir disimpan dan ditampilkan dari MySQL.
-
-**Lakukan**
-1. Buat `sql/skema.sql`:
-   ```sql
-   CREATE DATABASE IF NOT EXISTS webprofil CHARACTER SET utf8mb4;
-   USE webprofil;
-   CREATE TABLE IF NOT EXISTS pesan (
-     id INT AUTO_INCREMENT PRIMARY KEY,
-     nama VARCHAR(80) NOT NULL,
-     email VARCHAR(120) NOT NULL,
-     pesan TEXT NOT NULL,
-     dibuat TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-   );
-   ```
-   Jalankan lewat phpMyAdmin → tab **SQL** → tempel → **Go**.
-2. Buat `koneksi.php` (pengaturan lokal XAMPP; jangan pernah commit kata sandi server sungguhan):
-   ```php
-   <?php
-   $pdo = new PDO('mysql:host=127.0.0.1;dbname=webprofil;charset=utf8mb4', 'root', '', [
-       PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-   ]);
-   ```
-3. Di `proses.php`, ganti bagian simpan ke JSON dengan query berparameter:
-   ```php
-   require __DIR__ . '/koneksi.php';
-   $stmt = $pdo->prepare('INSERT INTO pesan (nama, email, pesan) VALUES (?, ?, ?)');
-   $stmt->execute([$nama, $email, $pesan]);
-   ```
-4. Buat `pesan.php` yang menampilkan pesan terbaru (`SELECT ... ORDER BY dibuat DESC LIMIT 20`) dengan `htmlspecialchars`.
-5. Opsional: ubah dan hapus pesan (UPDATE/DELETE dengan `prepare`).
-
-**Cek berhasil:** kirim formulir → baris baru muncul di phpMyAdmin dan di `pesan.php`.
-
-**Kalau macet**
-- *`could not find driver`*: ekstensi `pdo_mysql` mati di php.ini. Hapus `;` di depan `extension=pdo_mysql`, Restart Apache.
-- *`Access denied for user 'root'`*: kata sandi root MySQL-mu tidak kosong. Sesuaikan di `koneksi.php` (lokal saja).
-- *`Unknown database`*: `sql/skema.sql` belum dijalankan.
-
-**Commit:** `git commit -am "Sesi 3 lanjut: simpan dan tampilkan pesan dari MySQL (PDO)"`
-
-### 3.6 🟢 Personalisasi wajib
-- Data proyek di `data/proyek.json` berisi proyekmu sendiri (minimal 3), dengan tag yang kamu tentukan.
-- Tombol saring mengikuti tag milikmu.
-- Library dipilih sendiri, dengan alasan tertulis di README.
-
-**Commit:** `git commit -am "Sesi 3: data proyek dan tag milik sendiri"`
-
-### Prompt tanya AI (Sesi 3)
-> "Apa bedanya `textContent` dan `innerHTML`, dan kenapa `innerHTML` berbahaya untuk data dari pengguna? Beri penjelasan
-> konsep saja."
-
-### Daftar periksa Sesi 3
-- [ ] Daftar proyek dibuat dari data dengan fungsi
-- [ ] Tombol saring mengubah isi halaman
-- [ ] Satu library dari CDN dengan versi tetap, tercatat di README
-- [ ] Data dari `data/proyek.json` lewat `fetch`, dengan pesan memuat/kosong/galat
-- [ ] 🔵 Pesan tersimpan di MySQL lewat PDO dan query berparameter
-- [ ] Commit per langkah, sudah di-push
-
-### Kirim Tugas Mingguan Pertemuan 3
-Tautan commit yang memuat daftar proyek dinamis dan library (🔵: juga database), ditambah refleksi 2–3 kalimat.
+![Contoh SK-3: README bagian Proyek ini dan commit SK-3 di riwayat](docs/img/sk-3-dokumentasi.png)
 
 ---
 
-## Sesi 4: Penyelesaian dan pengajuan bukti
+## SK-4 Standar Kolaborasi Tim
 
-Rujukan belajar unit: J.620100.015.01, J.620100.016.01 (lihat [Lampiran](#unit-skkni--bagian-proyek)).
+**Tujuan:** draf rencana kerja tim tersusun: siapa mengerjakan apa, kapan, dan bagaimana tim berkoordinasi.
 
-### 4.1 🟢 Refactor dengan daftar periksa best practice
+**Yang dikerjakan**
+1. Kerjakan kuis Modul 4 di kursus Standar Karya.
+2. Isi `docs/rencana-tim.md`. Magang atau mengerjakan proyek sendirian? Susun rencana untuk tim tempat magang atau
+   proyekmu.
 
-**Tujuan:** kode lebih mudah dibaca dan dirawat tanpa mengubah perilaku halaman.
+**Berkas yang diisi:** `docs/rencana-tim.md`.
 
-**Lakukan** — periksa satu per satu, perbaiki yang belum:
-- [ ] Nama variabel dan fungsi menjelaskan isinya (`daftarProyek`, bukan `x`)
-- [ ] Tidak ada kode yang disalin berulang; bagian berulang dijadikan fungsi
-- [ ] Tidak ada `console.log` sisa uji coba
-- [ ] Tidak ada gaya di dalam HTML (`style="..."`)
-- [ ] Berkas tersusun: `css/`, `js/`, `data/`, `img/`, `sql/`
-- [ ] Indentasi rapi (Format Document) dan komentar hanya di bagian yang tidak langsung jelas
-- [ ] Gambar dikecilkan (di bawah ±300 KB) supaya halaman cepat dimuat
-- [ ] Inspect → **Lighthouse** → Analyze: catat skor Performance dan Accessibility sebelum dan sesudah perbaikan
-
-**Cek berhasil:** halaman tetap berfungsi sama; skor Lighthouse tidak turun.
-
-**Kalau macet**
-- *Halaman rusak sesudah refactor*: kembalikan ke commit terakhir yang baik dengan `git diff` untuk melihat perubahan, atau
-  `git checkout -- <berkas>` untuk membatalkan perubahan berkas yang belum di-commit.
-- *Lighthouse tidak ada*: pakai Chrome atau Edge, buka lewat `http://localhost/...`.
-
-**Commit:** `git commit -am "Sesi 4: refactor nama, fungsi, dan ukuran gambar"`
-
-### 4.2 🟢 README proyekmu sendiri
-
-**Tujuan:** orang lain bisa memahami dan menjalankan proyekmu dari README.
-
-**Lakukan** — ganti isi README ini (panduan) dengan README proyekmu. Simpan panduan ini sebagai `docs/PANDUAN.md` bila
-masih perlu. Isi minimal:
-```markdown
-# Web Profil <Nama>
-Ringkasan satu kalimat.
-
-## Fitur
-- ...
-
-## Cara menjalankan
-1. Pasang XAMPP, Start Apache (dan MySQL untuk fitur database).
-2. Salin folder ke `C:\xampp\htdocs\`.
-3. (Database) Jalankan `sql/skema.sql` di phpMyAdmin.
-4. Buka `http://localhost/<nama-folder>/`.
-
-## Tangkapan layar
-![Tampilan laptop](docs/laptop.png)
-![Tampilan HP](docs/hp.png)
-
-## Library yang dipakai
-- <nama> <versi> — alasan
-
-## Yang saya pelajari
-- ...
+**Commit**
+```bash
+git add docs/rencana-tim.md
+git commit -m "SK-4: Standar Kolaborasi Tim"
+git push
 ```
-Simpan tangkapan layar di `docs/`.
 
-**Cek berhasil:** buka repo di GitHub: README tampil dengan gambar, dan teman bisa menjalankan proyekmu hanya dengan
-mengikuti langkahnya.
+**Yang ditempel di BuktiKarya:** Beranda → ubin **Standar Karya** → Modul 4 → isian **Draf Rencana Kerja Tim** → salin
+isi `docs/rencana-tim.md` (tanpa judul catatan di atasnya) → tempel → **Kirim**.
 
-**Kalau macet**
-- *Gambar tidak tampil di GitHub*: jalur salah atau huruf besar-kecil nama berkas berbeda.
-- *Format berantakan*: baris kosong diperlukan sebelum dan sesudah daftar dan blok kode.
+**Contoh hasil yang benar**
 
-**Commit:** `git commit -am "Sesi 4: README proyek dengan cara menjalankan dan tangkapan layar"`
-
-### 4.3 🟢 GitHub Pages untuk bagian statis
-
-**Tujuan:** halaman statis bisa dibuka siapa pun lewat internet.
-
-**Lakukan**
-1. GitHub → repo-mu → **Settings** → **Pages**.
-2. **Source**: Deploy from a branch → **main** → `/ (root)` → **Save**.
-3. Tunggu 1–2 menit, buka alamat `https://<username>.github.io/web-profil-<namapanggilan>/`.
-4. GitHub Pages **tidak menjalankan PHP atau MySQL**. Bagian itu dibuktikan dengan **tangkapan layar** atau **video
-   pendek** dari laptopmu (kirim formulir → tampil terima kasih → data tersimpan). Simpan di `docs/` atau unggah videonya
-   dan tautkan di README.
-
-**Cek berhasil:** halaman terbuka di HP lewat alamat GitHub Pages; daftar proyek tampil (data JSON ikut termuat).
-
-**Kalau macet**
-- *404 di GitHub Pages*: berkas utama harus bernama `index.html` di akar repo; tunggu beberapa menit sesudah Save.
-- *Gaya tidak termuat*: jalur CSS diawali `/` (mis. `/css/style.css`). Pakai jalur relatif `css/style.css`.
-- *Formulir error di GitHub Pages*: itu wajar (tanpa PHP). Tulis di README bahwa formulir berjalan di lokal.
-
-**Commit:** `git commit -am "Sesi 4: tautan GitHub Pages dan bukti bagian PHP di README"`
-
-### 4.4 🟢 Mengajukan bukti di BuktiKarya
-
-**Tujuan:** mengajukan bukti kemampuan dengan menunjuk lokasi yang bisa langsung diperiksa.
-
-**Lakukan**
-1. Masuk ke BuktiKarya → kegiatan kelasmu → ajukan bukti untuk kemampuan yang diminta.
-2. Tempel **tautan commit** (bukan hanya tautan repo), supaya pemeriksa melihat versi yang kamu maksud.
-3. Untuk setiap kemampuan, tunjuk lokasi dengan format **`berkas · baris`**, contoh: `index.html · baris 12-30` atau
-   `js/app.js · baris 40-58`. Untuk video: menit, contoh `menit 1:20-2:05`.
-4. Jelaskan dengan kalimatmu sendiri apa yang kamu buat di lokasi itu dan kenapa begitu.
-5. Sebelum kirim, buka sendiri setiap tautan dalam jendela penyamaran (tanpa login) untuk memastikan bisa dibuka.
-
-**Cek berhasil:** sistem menerima pengajuan tanpa peringatan lokasi; tautan terbuka tanpa login.
-
-**Kalau macet**
-- *Nomor baris tidak ditemukan*: berkas di commit itu lebih pendek dari nomor baris yang kamu tulis. Buka berkas di tautan
-  commit dan salin nomor barisnya dari sana.
-- *Tautan tidak bisa dibuka orang lain*: repo masih Private. Ubah ke Public di Settings.
-- *Bingung kemampuan mana*: baca ulang deskripsi kemampuan di BuktiKarya, lalu cari bagian proyek yang paling cocok.
-
-### 4.5 🟢 Personalisasi wajib
-- README proyek ditulis dengan kata-katamu sendiri, termasuk bagian "Yang saya pelajari".
-- Tangkapan layar dan video berasal dari laptopmu.
-
-### Prompt tanya AI (Sesi 4)
-> "Ini daftar periksa best practice saya dan potongan kode saya: [tempel]. Bagian mana yang menurutmu belum memenuhi daftar
-> itu, dan kenapa? Jangan perbaiki kodenya, cukup tunjukkan dan jelaskan."
-
-### Daftar periksa Sesi 4
-- [ ] Refactor selesai; skor Lighthouse dicatat
-- [ ] README proyek: fitur, cara menjalankan, tangkapan layar, library
-- [ ] GitHub Pages aktif; bagian PHP/MySQL dibuktikan dengan tangkapan layar/video
-- [ ] Bukti diajukan dengan tautan commit dan lokasi `berkas · baris`
-- [ ] Semua tautan terbuka tanpa login
-
-### Kirim Tugas Mingguan Pertemuan 4
-Tautan commit final yang memuat README cara menjalankan, ditambah refleksi 2–3 kalimat.
+![Contoh SK-4: docs/rencana-tim.md terisi dan commit SK-4 di riwayat](docs/img/sk-4-rencana-tim.png)
 
 ---
 
-## Lampiran
+## SK-5 Etika Penggunaan AI dalam Proses Kerja
 
-Daftar periksa per sesi ada di akhir setiap sesi ([Sesi 1](#daftar-periksa-sesi-1), [Sesi 2](#daftar-periksa-sesi-2), [Sesi 3](#daftar-periksa-sesi-3), [Sesi 4](#daftar-periksa-sesi-4)).
+**Tujuan:** kamu menjawab tiga skenario etika AI dengan kalimatmu sendiri dan mencatat jujur penggunaan AI di repo ini.
 
-### Ide artikel: "Yang saya bangun di Sesi 1–2"
-Kerangka 5 kalimat (LinkedIn post atau blog), sertakan satu tangkapan layar dan tautan repo:
-1. Minggu ini saya membangun ______ (halaman profil / formulir kontak) dari kerangka kosong.
+**Yang dikerjakan**
+1. Kerjakan kuis Modul 5 di kursus Standar Karya.
+2. Di `docs/etika-ai.md`, salin ketiga skenario dari Modul 5 lalu tulis jawabanmu.
+3. Di README bagian **Penggunaan AI**, tulis 2–3 kalimat: alat AI apa yang kamu pakai, untuk apa, dan bagian mana yang
+   kamu tulis sendiri. Tidak memakai AI sama sekali? Tulis itu.
+
+**Berkas yang diisi:** `docs/etika-ai.md`; README bagian **Penggunaan AI**.
+
+**Commit**
+```bash
+git add docs/etika-ai.md README.md
+git commit -m "SK-5: Etika Penggunaan AI"
+git push
+```
+
+**Yang ditempel di BuktiKarya:** Beranda → ubin **Standar Karya** → Modul 5 → isian **Jawaban 3 Skenario Etika AI** →
+salin ketiga jawaban dari `docs/etika-ai.md` → tempel → **Kirim**.
+
+**Contoh hasil yang benar**
+
+![Contoh SK-5: README bagian Penggunaan AI dan commit SK-5 di riwayat](docs/img/sk-5-etika-ai.png)
+
+---
+
+## Cara owner/pemeriksa mengecek
+
+Pemeriksa membuka repo-mu dan mengecek lima hal, berurutan:
+1. **Riwayat commit** (tombol *commits*): ada commit `SK-0` sampai `SK-5`, berurutan, atas nama akunmu.
+2. **README bagian atas**: Tentang saya, Profil profesional (tiga tautan), Artikel saya, Proyek ini (lima
+   sub-bagian), Penggunaan AI terisi.
+3. **Berkas `docs/`**: `artikel.md`, `rencana-tim.md`, dan `etika-ai.md` terisi, dan isinya sama dengan yang kamu
+   tempel di BuktiKarya.
+4. **GitHub Pages hidup**: `https://<username>.github.io/web-profil-<namapanggilan>/` terbuka dan menautkan ke profil
+   BuktiKarya-mu.
+5. **Tautan di BuktiKarya** sama dengan yang tertulis di README.
+
+Bandingkan dengan [contoh hasil akhir](#contoh-hasil-akhir) sebelum kamu mengirim.
+
+---
+
+## Kalau macet
+
+**`fatal: not a git repository (or any of the parent directories): .git`**
+- *Penyebab:* terminal tidak sedang berada di folder repo.
+- *Perbaiki:* `cd ~/Documents/proyek/web-profil-<namapanggilan>`, lalu ulangi perintahmu. Tanda berhasil: muncul
+  `(main)` di ujung baris terminal.
+
+**Diminta login / `Permission denied` / `remote: Write access to repository not granted` / `403`**
+- *Penyebab:* GitHub tidak menerima kata sandi akun untuk push, atau kamu login dengan akun lain.
+- *Perbaiki:* saat jendela **Connect to GitHub** muncul, pilih **Sign in with your browser** dan login dengan akun
+  pemilik repo. Bila tersimpan akun yang salah: tekan tombol Windows → ketik **Credential Manager** → **Windows
+  Credentials** → hapus entri `git:https://github.com` → push lagi.
+
+**`! [rejected] main -> main (fetch first)`**
+- *Penyebab:* ada commit di GitHub yang belum ada di laptopmu (mis. dibuat di github.dev).
+- *Perbaiki:* `git pull`, lalu `git push` lagi. Bila muncul jendela editor berisi pesan *Merge branch…*, simpan dan
+  tutup saja (Ctrl+S lalu tutup tab).
+
+**GitHub Pages menampilkan 404**
+- *Penyebab:* Pages belum dinyalakan, masih diproses, sumbernya salah, atau repo Private.
+- *Perbaiki:* periksa **Settings → Pages**: Source = *Deploy from a branch*, Branch = *main* dan */ (root)*. Tunggu
+  2–5 menit. Pastikan `index.html` ada di akar repo dan repo **Public**.
+
+**Lupa `git add`: commit kosong atau perubahan tidak ikut**
+- *Tandanya:* `git commit` menampilkan `nothing added to commit`, atau di GitHub berkasmu belum berubah.
+- *Perbaiki:* `git status` → `git add <berkas>` → `git commit -m "..."` → `git push`. Ingat urutannya: **simpan → add
+  → commit → push**.
+
+**Salah menulis pesan commit (belum di-push)**
+- *Perbaiki:* `git commit --amend -m "SK-n: pesan yang benar"`. Sudah terlanjur di-push? Biarkan saja; buat commit
+  berikutnya dengan pesan yang benar.
+
+---
+
+## Ide artikel: kerangka 5 kalimat
+
+Kerangka untuk artikel blog atau unggahan LinkedIn. Sertakan satu tangkapan layar dan tautan repo:
+1. Minggu ini saya membangun ______ (halaman profil, repo pertama) dari templat.
 2. Bagian tersulit adalah ______, dan saya mengatasinya dengan ______.
 3. Hal pertama yang saya pelajari: ______.
 4. Hal kedua dan ketiga: ______ dan ______.
-5. Kodenya bisa dilihat di ______ (tautan repo); berikutnya saya akan mencoba ______.
-
-### Unit SKKNI ↔ bagian proyek
-> **Rujukan belajar, bukan penilaian BNSP/LSP.** Tabel ini membantu melihat bagian proyek mana yang berkaitan dengan unit
-> skema Asisten Pengembang Web (SKKNI No. 282 Tahun 2016). Menyelesaikan repo ini tidak berarti memenuhi unit tersebut.
-
-| Unit | Judul unit | Bagian proyek |
-|---|---|---|
-| J.620100.005.01 | Mengimplementasikan User Interface | Sesi 1 (HTML/CSS), Sesi 2 (formulir) |
-| J.620100.010.01 | Menerapkan Perintah Eksekusi Bahasa Pemrograman Berbasis Teks, Grafik, dan Multimedia | Sesi 2 (menjalankan PHP), Sesi 3 (JavaScript) |
-| J.620100.015.01 | Menyusun Fungsi, File atau Sumber Daya Pemrograman yang Lain dalam Organisasi yang Rapi | Sesi 1.5, Sesi 4 |
-| J.620100.016.01 | Menulis Kode dengan Prinsip sesuai Guidelines dan Best Practices | Sesi 1.5, Sesi 4 |
-| J.620100.017.02 | Mengimplementasikan Pemrograman Terstruktur | Sesi 2 (akses file), Sesi 3 (array, fungsi) |
-| J.620100.019.02 | Menggunakan Library atau Komponen Pre-Existing | Sesi 3 (library CDN) |
-
-### Glosarium
-- **Commit**: satu titik simpan perubahan di Git, dengan pesan yang menjelaskan apa yang berubah.
-- **Repo (repository)**: folder proyek beserta seluruh riwayat perubahannya.
-- **Semantik**: memakai elemen HTML sesuai maknanya (`<nav>` untuk navigasi, `<footer>` untuk kaki halaman).
-- **Flexbox**: cara CSS menyusun elemen dalam baris atau kolom.
-- **Responsif**: tampilan menyesuaikan lebar layar.
+5. Hasilnya bisa dilihat di ______ (tautan halaman profil atau repo); berikutnya saya akan mencoba ______.
 
 ---
 
-## Kelas yang memakai
-- *(diisi sesudah dipakai kelas)*
+## Penutup dan cheatsheet
 
+**Pola ini kamu ulang untuk setiap proyek berikutnya:** buat repo (dari templat atau kosong), clone ke
+`Documents/proyek`, ubah → simpan → status → add → commit → push, tulis README yang jelas, dan tautkan hasilnya ke
+profil BuktiKarya-mu. Ikut kelas lanjutan, mis. kelas web? Materinya ada di
+[panduan-kelas-web](https://github.com/komarudin-syarif/panduan-kelas-web); kamu tetap bekerja di repo ini.
+
+**Cheatsheet**
+
+| Mau apa | Perintah | Diketik di |
+|---|---|---|
+| Aku di folder mana? | `pwd` | terminal |
+| Lihat isi folder | `ls` | terminal |
+| Pindah folder | `cd nama-folder` · naik: `cd ..` · ke rumah: `cd ~` | terminal |
+| Buat folder | `mkdir nama-folder` | terminal |
+| Kenalkan diri (sekali) | `git config --global user.name "Nama"` dan `git config --global user.email "surel"` | terminal, di mana saja |
+| Cek pengaturan | `git config --list` (keluar: `q`) | terminal |
+| Salin repo ke laptop | `git clone https://github.com/<username>/<repo>.git` | terminal, di `Documents/proyek` |
+| Buka di VS Code | `code .` | terminal, di folder repo |
+| Apa yang berubah? | `git status` | terminal, di folder repo |
+| Tandai berkas | `git add nama-berkas` · semua: `git add .` | terminal, di folder repo |
+| Simpan titik | `git commit -m "SK-n: pesan"` | terminal, di folder repo |
+| Kirim ke GitHub | `git push` | terminal, di folder repo |
+| Ambil dari GitHub | `git pull` | terminal, di folder repo |
+| Lihat riwayat | `git log --oneline` (keluar: `q`) | terminal, di folder repo |
+| Simpan berkas | **Ctrl+S** | VS Code |
+| Pratinjau README | **Ctrl+Shift+V** | VS Code |
+
+---
+
+Gambar berlabel "Ilustrasi" adalah gambar penjelas, bukan tangkapan layar asli; gambar lain diambil dari repo contoh
+fiktif [web-profil-contoh](https://github.com/komarudin-syarif/web-profil-contoh) (nama dan foto ilustrasi).
 Lisensi: MIT. Repo ini tidak berisi data pribadi siapa pun.
